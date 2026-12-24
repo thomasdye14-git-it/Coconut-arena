@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-24",
+  "source": "arena-current.html",
+  "arenaVersion": "1.9.373",
+  "rulesEngineVersion": "1.9.189",
+  "runner": "Playwright + Firefox",
+  "testFile": "tests/production-engine-adapter.spec.mjs",
+  "result": {
+    "passed": 3,
+    "failed": 0,
+    "total": 3,
+    "durationSeconds": 49.9
+  },
+  "tests": [
+    {
+      "name": "production Arena page starts without uncaught browser errors",
+      "status": "PASS",
+      "assertions": [
+        "Coconut Arena page title",
+        "start control visible",
+        "no page errors",
+        "no console errors"
+      ]
+    },
+    {
+      "name": "adapter invokes the production activated-ability resolver and asserts resulting game state",
+      "status": "PASS",
+      "productionFunctions": [
+        "createPlayer",
+        "activateBoardAbility",
+        "parseActivatedAbilityBlocks"
+      ],
+      "assertions": [
+        "activated ability accepted",
+        "ink 5 to 4",
+        "lore 0 to 1"
+      ]
+    },
+    {
+      "name": "adapter calls the production Coconut compiler and turn-state initializer",
+      "status": "PASS",
+      "productionFunctions": [
+        "createPlayer",
+        "resetCoconutTurnState",
+        "compileCoconutDefinition",
+        "coconutState"
+      ],
+      "assertions": [
+        "Mufasa Coconut selected",
+        "compiler returns non-none status",
+        "used state reset"
+      ]
+    }
+  ],
+  "limitations": [
+    "No Coconut passive record marked PASS by this adapter milestone.",
+    "No full deck certification or four-player match executed.",
+    "No triggered-choice or bot-resolution scenario included."
+  ]
+}
