@@ -1,0 +1,220 @@
+{
+  "arenaBuild": "1.9.373",
+  "rulesEngine": "1.9.189",
+  "source": "arena-current.html",
+  "sourceBlobSha": "a85ac635e693408bc61c1f15a16b2cce6c3a81c7",
+  "expectedCount": 30,
+  "extractedCount": 30,
+  "entries": [
+    {
+      "id": "scar",
+      "label": "Scar — Finally King",
+      "ink": "Steel",
+      "ability": "During your turn, you pay 1 less for the first Ally character you play.",
+      "rule": "ally-discount"
+    },
+    {
+      "id": "ariel",
+      "label": "Ariel — Spectacular Singer",
+      "ink": "Amber",
+      "ability": "Whenever a Princess character of yours sings a song, gain lore equal to her Lore value.",
+      "rule": "princess-song-lore"
+    },
+    {
+      "id": "pooh",
+      "label": "Winnie the Pooh — Hunny Wizard",
+      "ink": "Amethyst",
+      "ability": "Whenever you play a character without an ability, you may pay 1 ink to draw a card.",
+      "rule": "vanilla-character-draw"
+    },
+    {
+      "id": "stitch",
+      "label": "Stitch — Rock Star",
+      "ink": "Amber",
+      "ability": "Once during your turn, you may play a character with cost 2 or less from your hand for free. If you have a character named Stitch in play, you may play a character with cost 2 or less from your discard for free instead.",
+      "rule": "free-small-character"
+    },
+    {
+      "id": "ursula",
+      "label": "Ursula — Deceiver of All",
+      "ink": "Emerald",
+      "ability": "Your characters count as having +1 cost for singing songs. Your characters named Ursula count as having +2 cost instead.",
+      "rule": "song-singer-value"
+    },
+    {
+      "id": "mickey",
+      "label": "Mickey Mouse — Brave Little Tailor",
+      "ink": "Ruby",
+      "ability": "Mickey Mouse character cards in your hand, deck, and discard gain Shift 2.",
+      "rule": "mickey-shift"
+    },
+    {
+      "id": "mufasa",
+      "label": "Mufasa — Ruler of Pride Rock",
+      "ink": "Sapphire",
+      "ability": "Once during your turn, you may pay 5 ink to put the top 2 cards of your deck into your inkwell facedown and exerted.",
+      "rule": "mufasa-ramp"
+    },
+    {
+      "id": "nick",
+      "label": "Nick Wilde — Wily Fox",
+      "ink": "Sapphire",
+      "ability": "You may have up to 4 copies of Pawpsicle in your deck. Once during your turn, you may banish 4 of your items to gain 4 lore.",
+      "rule": "pawpsicle-and-item-sacrifice"
+    },
+    {
+      "id": "snow-white",
+      "label": "Snow White — Merry as the Morning",
+      "ink": "Amethyst",
+      "ability": "Once per game during your turn, reveal your hand. If you have a Snow White and 7 or more differently named Seven Dwarfs characters among your hand, discard, and play area, your characters get +2 Lore for the rest of the game.",
+      "rule": "seven-dwarfs-team-buff"
+    },
+    {
+      "id": "donald",
+      "label": "Donald Duck — Fred Honeywell",
+      "ink": "Emerald",
+      "ability": "You pay 1 less to use Boost abilities and to play characters or locations with Boost.",
+      "rule": "boost-discount"
+    },
+    {
+      "id": "mr-incredible",
+      "label": "Mr. Incredible — Super Strong",
+      "ink": "Ruby",
+      "ability": "Whenever you play a Super character, they gain Rush this turn and you may exert a chosen opposing character with less Strength than them.",
+      "rule": "super-rush-and-exert"
+    },
+    {
+      "id": "moana",
+      "label": "Moana — Curious Explorer",
+      "ink": "Sapphire",
+      "ability": "During your turn, if you have a Moana, Heihei, or Pua character in play, you may ink an additional card.",
+      "rule": "extra-ink"
+    },
+    {
+      "id": "john-silver",
+      "label": "John Silver — Greedy Treasure Seeker",
+      "ink": "Steel",
+      "ability": "Once during your turn, whenever a character quests while at a location, you may discard your hand. If you do, draw cards equal to that character’s Lore.",
+      "rule": "location-quest-hand-refresh"
+    },
+    {
+      "id": "robin-hood",
+      "label": "Robin Hood — Sneaky Sleuth",
+      "ink": "Emerald",
+      "ability": "At the start of your first turn, you may play Robin’s Bow from your collection for free. Whenever you play a character named Robin Hood, deal 1 damage to a chosen opposing character or location.",
+      "rule": "robin-bow-and-damage"
+    },
+    {
+      "id": "tinker-bell",
+      "label": "Tinker Bell — Giant Fairy",
+      "ink": "Steel",
+      "ability": "Whenever one of your other abilities or actions deals damage to an opposing character, deal 1 damage to that character.",
+      "rule": "damage-amplifier"
+    },
+    {
+      "id": "sisu",
+      "label": "Sisu — Emboldened Warrior",
+      "ink": "Ruby",
+      "ability": "All characters with more Strength than each opposing character can quest the turn they are played.",
+      "rule": "strength-based-early-quest"
+    },
+    {
+      "id": "pocahontas",
+      "label": "Pocahontas — Peacekeeper",
+      "ink": "Amber",
+      "ability": "At the end of your turn, if none of your characters challenged this turn and 1 or more quested this turn, chosen opposing character gains Adventurous until the start of your next turn and you gain 1 lore. (They can’t challenge and must quest each turn if able.)",
+      "rule": "pocahontas-adventurous-lore"
+    },
+    {
+      "id": "dumbo",
+      "label": "Dumbo — Ninth Wonder of the Universe",
+      "ink": "Amethyst",
+      "ability": "You may use the exert abilities of your characters the turn they are played.",
+      "rule": "immediate-exert-abilities"
+    },
+    {
+      "id": "woody-buzz",
+      "label": "Woody & Buzz Lightyear — Best Buddies",
+      "ink": "Amber/Emerald",
+      "ability": "Once during your turn, you may pay 1 less for the next Toy character you play this turn. If you do and you have a character named Woody and a character named Buzz Lightyear in play, draw a card.",
+      "rule": "toy-discount"
+    },
+    {
+      "id": "belle-beast",
+      "label": "Belle & Beast — Certain as the Sun",
+      "ink": "Ruby/Sapphire",
+      "ability": "Whenever one of your characters with cost 5 or more readies, draw a card.",
+      "rule": "big-character-readies-draw"
+    },
+    {
+      "id": "peter-tink",
+      "label": "Peter Pan & Tinker Bell — Fast Friends",
+      "ink": "Amethyst/Ruby",
+      "ability": "Once during your turn, you may give a chosen character Evasive until the start of your next turn. If they already had Evasive, they get +1 Strength until then.",
+      "rule": "evasive-grant"
+    },
+    {
+      "id": "madrigal",
+      "label": "The Madrigal Family — Every Generation",
+      "ink": "Amber/Sapphire",
+      "ability": "During your turn, whenever you remove 1 or more damage from one of your characters, you may ready them. If you do, they can’t quest or challenge for the rest of this turn.",
+      "rule": "heal-and-ready"
+    },
+    {
+      "id": "aladdin-genie",
+      "label": "Aladdin & Genie — Mischievous Pals",
+      "ink": "Amethyst/Emerald",
+      "ability": "Whenever you draw a card during your turn, if it is the third card you drew this turn, gain 2 lore.",
+      "rule": "third-draw-lore"
+    },
+    {
+      "id": "vine",
+      "label": "The Vine — Towering Stalk",
+      "ink": "Steel",
+      "ability": "Once during your turn, for each Floodborn character you have in play, you may pay 1 less for the next Floodborn character you play this turn.",
+      "rule": "floodborn-discount"
+    },
+    {
+      "id": "darkwing-launchpad",
+      "label": "Darkwing Duck & Launchpad — St. Canard’s Finest",
+      "ink": "Sapphire/Steel",
+      "ability": "During your turn, whenever an opposing character is banished in a challenge, gain 1 lore. If it was a Villain, gain 3 lore instead.",
+      "rule": "challenge-banish-lore"
+    },
+    {
+      "id": "pete",
+      "label": "Pete — Bad Guy",
+      "ink": "Emerald",
+      "ability": "Whenever you play an action, if it is the second action you played this turn, a chosen opposing character gains Reckless and can’t challenge your characters or locations until the start of your next turn.",
+      "rule": "second-action-pete"
+    },
+    {
+      "id": "black-cauldron",
+      "label": "The Black Cauldron",
+      "ink": "Amber",
+      "ability": "Whenever one of your characters is banished, you may put that card from your discard under one of your items named The Black Cauldron faceup.",
+      "rule": "cauldron-recursion"
+    },
+    {
+      "id": "merida",
+      "label": "Merida — Wisp Conjurer",
+      "ink": "Amethyst",
+      "ability": "Once during your turn, you may have the next character you play this turn enter play exerted. Whenever a character of yours enters play exerted, you may pay 1 ink to gain 1 lore.",
+      "rule": "exerted-entry-lore"
+    },
+    {
+      "id": "judy-hopps",
+      "label": "Judy Hopps — Uncovering Clues",
+      "ink": "Sapphire",
+      "ability": "Whenever one of your Detective characters quests, you may pay 2 ink to put the top card of your deck into your inkwell facedown and exerted.",
+      "rule": "detective-quest-ramp"
+    },
+    {
+      "id": "maui",
+      "label": "Maui — Half-Shark",
+      "ink": "Ruby",
+      "ability": "During your turn, you pay 1 less for the first action with cost 4 or more that you play.",
+      "rule": "large-action-discount"
+    }
+  ]
+}
