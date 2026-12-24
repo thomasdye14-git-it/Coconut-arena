@@ -18,7 +18,7 @@ Catalog lookup, text parsing, compiler recognition, syntax checks, static regres
 
 ## Program workstreams
 
-1. **Coconut catalog inventory:** extract all 30 catalogued Coconut entries from the active build; record exact IDs, names, printed text, colors, and linked recommended deck.
+1. **Coconut catalog inventory:** COMPLETE for v1.9.373. Exact 30 IDs, names, printed text, colors, and rule keys are saved in `reports/Coconut_Catalog_v1.9.373.json`.
 2. **Deck inventory:** register every supplied/recommended Coconut deck, exact decklist, ink colors, deck size, unique-card count, and card-catalog resolution.
 3. **Ability inventory:** enumerate every printed ability/effect record for every deck card, plus each Coconut passive. Do not collapse separate abilities on one card into a single test.
 4. **Real-engine adapter:** expose the Arena's live state constructors, payment/legality functions, trigger queue, action resolver, and end-of-action hooks to deterministic tests. The adapter must call production functions, not reimplement rules.
@@ -47,7 +47,7 @@ The following additional Coconut/deck names have been supplied in the project co
 - John Silver
 - Tinker Bell
 
-These are intake records, not claims that all 30 catalog entries or all associated decks have been inventoried. The full 30-entry catalog must be extracted from v1.9.373 and reconciled with user-supplied decks before the program denominator is declared complete.
+These are intake records, not claims that all associated decks have been inventoried. The exact 30-entry catalog was extracted from v1.9.373 and saved separately. The full deck denominator still requires importing/reconciling each recommended and user-supplied decklist.
 
 ## Current blockers and verified boundaries
 
@@ -69,8 +69,8 @@ Never mark an entire deck or Coconut certified from a partial batch. Never count
 
 ## Immediate execution order
 
-1. Extract and reconcile all 30 Coconut catalog entries from the active v1.9.373 source.
-2. Import all known decklists and create a global per-record index; preserve Ursula's 94 rows as one deck-specific ledger.
-3. Resolve the real-engine adapter blocker and prove it with one known, deterministic ability scenario.
-4. Begin the first 10-record runtime batch only after that adapter proof passes.
+1. Import all known decklists and create a global per-record index; preserve Ursula's 94 rows as one deck-specific ledger.
+2. Resolve the real-engine adapter blocker and prove it with one known, deterministic ability scenario.
+3. Generate an individual test scenario for each of the 30 Coconut passive abilities.
+4. Begin the first 10-record runtime batch only after the adapter proof passes.
 5. Continue across all decks in checkpointed batches; publish aggregate status by Coconut, deck, and ability family.
