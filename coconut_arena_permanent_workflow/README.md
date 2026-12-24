@@ -5,8 +5,9 @@ Start with `COCONUT_ARENA_WORKFLOW.md`. The current source baseline is **Coconut
 ## Certification status
 
 - The 30 Coconut catalog entries have been inventoried from the active source.
-- The 30 Coconut passive records are individually tracked; all remain **NOT_RUN** until exercised against the production engine.
-- The existing Node VM regression suite exercises production engine functions, but is not a substitute for live browser gameplay.
-- Firefox environment smoke tests have been verified against a standalone fixture. Arena UI startup and full-match tests still need to run against the active Arena source.
+- The production-source Playwright + Firefox adapter is implemented.
+- Initial adapter execution: **3 passed, 0 failed**. This includes real page startup, a production activated-ability payment/effect state assertion, and production Coconut compiler/state initialization.
+- The 30 Coconut passive records remain **NOT_RUN** until each passive is exercised in a dedicated production-engine scenario.
+- The existing Node VM regression suite is useful supporting coverage, but does not replace live browser gameplay or full-match certification.
 
-**No Coconut passive or deck ability is marked gameplay-certified until its assertions execute against the production Arena rules engine.**
+**No Coconut passive or deck ability is marked gameplay-certified until its own production Arena scenario and assertions pass.**
