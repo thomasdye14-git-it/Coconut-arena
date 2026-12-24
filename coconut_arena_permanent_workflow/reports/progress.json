@@ -1,11 +1,11 @@
 {
   "workflowVersion": "1.0",
-  "lastUpdated": "2026-12-11",
-  "activeBuild": "Coconut Arena v1.9.373 \u2014 Activated Choice / Morph Shift / Mulan / Diablo Fix",
+  "lastUpdated": "2026-12-24",
+  "activeBuild": "Coconut Arena v1.9.373 — Activated Choice / Morph Shift / Mulan / Diablo Fix",
   "activeBuildFile": "arena-current.html",
   "browserRunner": "Playwright + Firefox",
   "chromium": "excluded: prior ERR_BLOCKED_BY_ADMINISTRATOR; do not bypass policy",
-  "firefoxEnvironmentSmoke": "PASS \u2014 standalone fixture only; not Arena UI certification",
+  "firefoxEnvironmentSmoke": "PASS — standalone fixture only; not Arena UI certification",
   "arenaUiStartupTests": "NOT_RUN",
   "ursula": {
     "deckInstances": 60,
@@ -30,12 +30,11 @@
     "ARENA-BUG-008"
   ],
   "nextSteps": [
-    "Run a real four-player Firefox match against v1.9.373 and verify bot activated choices never appear as human choices",
-    "Verify Tinker Bell \u2014 Giant Fairy shifts onto Morph \u2014 Little Imitator in the actual UI",
-    "Verify Mulan \u2014 Elite Archer Shift bonus and Diablo \u2014 Maleficent\u2019s Spy hand inspection in a live match",
-    "Export the next game report and inspect the new performance timing snapshot to separate compute time from choice wait time",
-    "Revalidate and execute the 94 Ursula ability records in batches of 10 with durable checkpoints",
-    "Fix and retest all remaining open bugs, then certify the Ursula four-player match through a genuine victory"
+    "Implement a thin Playwright + Firefox adapter that loads the exact v1.9.373 Arena source and invokes production rule/state functions.",
+    "Run Arena startup UI tests against v1.9.373 and capture page/console errors.",
+    "Certify the 30 Coconut passive records and all associated deck ability records in batches of 10 using production gameplay state assertions.",
+    "Run human-versus-three-bot full-match certification and export a fresh game report.",
+    "Measure and address bot-resolution pauses using a fresh live-match timing report."
   ],
   "sandbox": {
     "provider": "Vercel",
@@ -45,11 +44,11 @@
     "state": "persistent named sandbox; automatic snapshots; retain latest 5 snapshots (7-day expiry each)",
     "playwright": "@playwright/test installed",
     "browser": "Firefox installed and launched successfully against a standalone data URL",
-    "testDiscovery": "PASS \u2014 2 Firefox test cases listed",
-    "arenaFilesStaged": "NO \u2014 current Arena source and deck ledger are preserved in the Library package but not yet copied into the remote sandbox"
+    "testDiscovery": "PASS — 2 Firefox test cases listed",
+    "arenaFilesStaged": "NO — current Arena source and deck ledger are preserved in the Library package but not yet copied into the remote sandbox"
   },
   "workspaceValidation": {
-    "result": "PASS \u2014 source syntax 111/111, core engine regressions 489/489, targeted v1.9.373 regressions 13/13",
+    "result": "PASS — source syntax 111/111, core engine regressions 489/489, targeted v1.9.373 regressions 13/13",
     "note": "Node VM execution of Arena source; not a real Firefox UI or live-match certification."
   },
   "validation": {
@@ -78,7 +77,7 @@
         "trigger controller vs event actor separation"
       ]
     },
-    "liveFirefoxMatch": "NOT_RUN \u2014 no real four-player Arena match executed against v1.9.373",
+    "liveFirefoxMatch": "NOT_RUN — no real four-player Arena match executed against v1.9.373",
     "performanceMeasurement": "Instrumentation added; actual match timing data not yet collected",
     "performanceInstrumentation": "Includes bot delay/wait helpers in addition to rendering, trigger, action, bot-turn, and modal timing."
   },
@@ -96,7 +95,34 @@
     "round": 13,
     "turnCount": 49,
     "totalLogEntries": 506,
-    "winner": "Bot \u00b7 Control"
+    "winner": "Bot · Control"
   },
-  "sourceSha256": "6d5d1ec8bb49dea8c7712d0192721aac8ec2a8eb87429ea26bbdba738de8a3b7"
+  "sourceSha256": "6d5d1ec8bb49dea8c7712d0192721aac8ec2a8eb87429ea26bbdba738de8a3b7",
+  "coconuts": {
+    "catalog": "reports/Coconut_Catalog_v1.9.373.json",
+    "catalogEntries": 30,
+    "passiveLedger": "reports/Coconut_Passive_30_Runtime_Ledger.json",
+    "runtime": {
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "notRun": 30
+    },
+    "status": "Inventory complete; production-engine runtime certification not yet executed."
+  },
+  "engineAdapter": {
+    "status": "Production function inventory identified; Firefox adapter implementation and execution pending.",
+    "identifiedFunctions": [
+      "activateBoardAbility",
+      "queueTriggersForEvent",
+      "processTriggerQueue",
+      "applyEffectStepWithContext",
+      "applyActionStep",
+      "playCard",
+      "questCard",
+      "createPlayer",
+      "startGame"
+    ],
+    "arenaSourceExecutedInFirefox": false
+  }
 }
