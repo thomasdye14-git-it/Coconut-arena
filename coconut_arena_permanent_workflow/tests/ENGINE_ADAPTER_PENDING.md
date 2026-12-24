@@ -1,36 +1,29 @@
-# Engine adapter status — callable production APIs identified; execution pending
+# Production engine adapter — initial Firefox execution passed
 
-The Firefox runner has been smoke-tested against a standalone fixture. The Arena source has not yet been executed in the Firefox harness, and no full browser rules-engine adapter has been certified.
+The production-source Playwright adapter is implemented in `tests/production-engine-adapter.spec.mjs`. It loads the exact repository `arena-current.html` page in Firefox and installs a thin test bridge over the page's existing lexical production functions. The bridge does not implement game rules.
 
-## Production functions identified in v1.9.373
+## Verified execution
 
-The following functions are defined in `arena-current.html` and are used by live gameplay:
+Executed with Playwright + Firefox against the cloned repository's active source:
 
-- `activateBoardAbility(card, player, index, ...)` — activated ability entry point, including cost validation/payment and effect resolution.
-- `queueTriggersForEvent(type, eventPlayer, eventCard, ...)` — queues triggered abilities from gameplay events.
-- `processTriggerQueue(onComplete)` — resolves queued triggers and player choices.
-- `applyEffectStepWithContext(step, player, target, state)` — shared effect-step application path.
-- `applyActionStep(step, player, target, ...)` — lower-level shared action/effect operation.
-- `playCard(card, player, ...)`, `questCard(card, player)`, and the challenge pipeline — live card/turn action paths.
-- `createPlayer(...)` and `startGame()` — player/game setup entry points.
+- Production Arena page startup: **PASS** — page title and start control present; no uncaught page errors or console errors.
+- Production activated ability: **PASS** — the test called `activateBoardAbility` on a fixture board item with a structured 1-ink cost and “Gain 1 lore” effect; asserted ink decreased from 5 to 4 and player lore increased from 0 to 1.
+- Production Coconut setup/compiler: **PASS** — created a player through `createPlayer`, initialized global game state, called `resetCoconutTurnState` and `compileCoconutDefinition` for Mufasa, and asserted the expected Coconut ID/state.
 
-These names are an API inventory, not proof that a test adapter can safely invoke every function in isolation. The functions close over the Arena's global game state and UI, so the adapter must initialize the same state shape and stub only presentation boundaries, never rule outcomes.
+**Result: 3 passed, 0 failed** (Playwright Firefox; 49.9 seconds).
 
-## Adapter acceptance criteria
+## Adapter contract
 
-1. Load the exact active `arena-current.html` source in a controlled browser context using Playwright + Firefox. Chromium remains excluded.
-2. Build realistic game state with the production player/card constructors and the same global state shape used by live play.
-3. Invoke production entry points, including `activateBoardAbility`, `queueTriggersForEvent`, and `processTriggerQueue`; do not reimplement costs, targets, triggers, or effects in test code.
-4. Assert resulting board/hand/discard/ink/lore/turn state and trigger ordering, not merely parser output or log messages.
-5. Capture page errors, console errors, unresolved modals, and timeouts.
-6. Keep every unexecuted ledger record **NOT_RUN**. A static parse, source syntax check, or standalone fixture does not qualify as gameplay certification.
+The adapter calls production functions:
+- `createPlayer`
+- `activateBoardAbility`
+- `parseActivatedAbilityBlocks`
+- `compileCoconutDefinition`
+- `resetCoconutTurnState`
+- `coconutState`
 
-## Current status
+The bridge is installed only by the test, after the real Arena page loads. Test fixtures provide state and card inputs; assertions inspect production state changes.
 
-- API inventory: **identified**.
-- Production-source Firefox adapter: **NOT_IMPLEMENTED**.
-- Arena startup in Firefox: **NOT_RUN**.
-- Live activated/triggered ability certification: **NOT_RUN**.
-- Full four-player match certification: **NOT_RUN**.
+## Remaining scope
 
-The next implementation step is a thin Playwright adapter that loads the production page and exposes a controlled test-only bridge to the existing functions after the game initializes. The bridge must not create a parallel rules implementation.
+This is the first working production-source Firefox adapter milestone, not complete gameplay certification. It does not yet prove all Coconut passives, all 94 Ursula records, every deck's card effects, trigger-choice UI, bot turns, or a complete four-player match. Those records remain NOT_RUN until their own production-engine scenarios are executed.
