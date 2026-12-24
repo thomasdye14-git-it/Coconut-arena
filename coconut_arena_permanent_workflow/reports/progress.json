@@ -30,11 +30,9 @@
     "ARENA-BUG-008"
   ],
   "nextSteps": [
-    "Implement a thin Playwright + Firefox adapter that loads the exact v1.9.373 Arena source and invokes production rule/state functions.",
-    "Run Arena startup UI tests against v1.9.373 and capture page/console errors.",
-    "Certify the 30 Coconut passive records and all associated deck ability records in batches of 10 using production gameplay state assertions.",
-    "Run human-versus-three-bot full-match certification and export a fresh game report.",
-    "Measure and address bot-resolution pauses using a fresh live-match timing report."
+    "Expand production adapter fixtures for Coconut passives and triggered/activated ability families; certify records in batches of 10.",
+    "Add bot-turn and trigger-choice UI scenarios against production state APIs.",
+    "Run complete human-versus-three-bot match and inspect timing report."
   ],
   "sandbox": {
     "provider": "Vercel",
@@ -79,7 +77,14 @@
     },
     "liveFirefoxMatch": "NOT_RUN — no real four-player Arena match executed against v1.9.373",
     "performanceMeasurement": "Instrumentation added; actual match timing data not yet collected",
-    "performanceInstrumentation": "Includes bot delay/wait helpers in addition to rendering, trigger, action, bot-turn, and modal timing."
+    "performanceInstrumentation": "Includes bot delay/wait helpers in addition to rendering, trigger, action, bot-turn, and modal timing.",
+    "productionFirefoxAdapter": {
+      "passed": 3,
+      "failed": 0,
+      "total": 3,
+      "method": "Playwright + Firefox loading arena-current.html; production function calls and state assertions",
+      "report": "reports/production-engine-adapter-firefox-2026-12-24.json"
+    }
   },
   "gameplayFixes": {
     "activatedChoiceOwnership": "IMPLEMENTED / TARGETED TESTS PASS / LIVE MATCH RETEST PENDING",
@@ -111,18 +116,27 @@
     "status": "Inventory complete; production-engine runtime certification not yet executed."
   },
   "engineAdapter": {
-    "status": "Production function inventory identified; Firefox adapter implementation and execution pending.",
-    "identifiedFunctions": [
-      "activateBoardAbility",
-      "queueTriggersForEvent",
-      "processTriggerQueue",
-      "applyEffectStepWithContext",
-      "applyActionStep",
-      "playCard",
-      "questCard",
-      "createPlayer",
-      "startGame"
+    "status": "IMPLEMENTED / INITIAL FIREFOX EXECUTION PASS",
+    "testFile": "tests/production-engine-adapter.spec.mjs",
+    "runner": "Playwright + Firefox",
+    "result": {
+      "passed": 3,
+      "failed": 0,
+      "total": 3,
+      "durationSeconds": 49.9
+    },
+    "arenaSourceExecutedInFirefox": true,
+    "coverage": [
+      "production Arena startup",
+      "production activateBoardAbility cost/effect state transition",
+      "production Coconut compiler and turn-state initialization"
     ],
-    "arenaSourceExecutedInFirefox": false
+    "remaining": [
+      "per-Coconut passive scenarios",
+      "full ability ledger execution",
+      "trigger-choice UI",
+      "bot turns",
+      "four-player match"
+    ]
   }
 }
