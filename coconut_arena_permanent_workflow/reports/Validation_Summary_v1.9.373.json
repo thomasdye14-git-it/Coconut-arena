@@ -1,0 +1,40 @@
+{
+  "build": "1.9.373",
+  "rulesEngine": "1.9.189",
+  "inlineScripts": {
+    "passed": 111,
+    "failed": 0
+  },
+  "coreSuites": {
+    "count": 13,
+    "passed": 489,
+    "failed": 0
+  },
+  "targetedTests": {
+    "passed": 16,
+    "failed": 0
+  },
+  "liveFirefoxMatch": "NOT_RUN",
+  "ursulaAbilityLedger": {
+    "passed": 0,
+    "notRun": 94
+  },
+  "sourceSha256": "6d5d1ec8bb49dea8c7712d0192721aac8ec2a8eb87429ea26bbdba738de8a3b7",
+  "performanceInstrumentation": [
+    "render",
+    "processTriggerQueue",
+    "continueActionResolution",
+    "queueTriggersForEvent",
+    "applyRecognizedTrigger",
+    "activateBoardAbility",
+    "botTurn",
+    "botTurnImmediate",
+    "botTurnWithResolutionPauses",
+    "arenaPauseDelay",
+    "awaitBotResolutionPause",
+    "waitForBotTurnAdvance",
+    "resolveBotActionAfterAnnouncement",
+    "choiceModalWait",
+    "triggerModalWait"
+  ]
+}

@@ -1,0 +1,880 @@
+{
+  "title": "Ursula — Deceiver of All Coconut Deck Structural Validation",
+  "build": "Coconut Arena v1.9.366 Donald Certification Build (catalog and validator source)",
+  "catalog": {
+    "formatVersion": "2.4.1",
+    "generatedOn": "2026-11-08T19:41:39",
+    "sourceCardRecords": 3556
+  },
+  "coconut": {
+    "id": "ursula",
+    "label": "Ursula — Deceiver of All",
+    "associated": "Ursula - Deceiver of All",
+    "ink": "Emerald"
+  },
+  "requestedInkText": "ember / ruby / amethyst",
+  "interpretedInks": [
+    "Emerald",
+    "Ruby",
+    "Amethyst"
+  ],
+  "inkInterpretation": "Interpreted \"ember\" as Emerald because the built-in Ursula Coconut requires Emerald and every listed card is in Emerald, Ruby, or Amethyst. Amber is not represented in the list.",
+  "summary": {
+    "deckInstances": 60,
+    "uniqueNames": 57,
+    "catalogResolvedUnique": 57,
+    "missingUnique": [],
+    "inkCounts": {
+      "Amethyst": 18,
+      "Ruby": 16,
+      "Emerald": 26
+    },
+    "abilityRecords": 94,
+    "abilityTypes": {
+      "triggered": 28,
+      "action-effect": 23,
+      "activated": 5,
+      "static": 20,
+      "keyword": 18
+    }
+  },
+  "checks": {
+    "at_least_60_cards": true,
+    "at_most_three_inks": true,
+    "includes_coconut_ink": true,
+    "includes_linked_coconut_card": true,
+    "linked_card_copy_limit": true,
+    "all_other_cards_singleton": true,
+    "all_cards_within_selected_inks": true,
+    "all_57_names_resolved": true,
+    "deck_is_exactly_60": true,
+    "no_bend_to_my_will": true
+  },
+  "structuralValidation": "PASS",
+  "runtimeCertification": {
+    "individualAbilityRecordsTestedInThisRun": 0,
+    "individualAbilityRecordsInDeck": 94,
+    "fullFourPlayerMatchCompleted": false,
+    "reason": "Headless Chromium navigation to the local build was blocked by the environment (ERR_BLOCKED_BY_ADMINISTRATOR); no runtime passes are claimed from this run."
+  },
+  "priorRelevantRegressionEvidence": [
+    {
+      "item": "Ursula Coconut Singer bonus (+1; +2 for Ursula characters)",
+      "recorded": "Passed in the v1.9.305 rules audit; not rerun in this environment."
+    },
+    {
+      "item": "Ursula - Deceiver of All song replay retains the exact sung Song and its card audit reports no unresolved effect family",
+      "recorded": "Passed in the v1.9.305 rules audit; not a full 94-record deck certification."
+    }
+  ],
+  "cards": [
+    {
+      "card": "Will o' the Wisp - Forest Spirit",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Character",
+      "setCode": "12",
+      "catalogId": 2966,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "COME ON OUT When this character is banished\nin a challenge, you may return this card to\nyour hand."
+    },
+    {
+      "card": "Shield of Virtue",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Item",
+      "setCode": "1",
+      "catalogId": 135,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "activated": 1,
+        "action-effect": 0
+      },
+      "printedText": "FIREPROOF ⟳, 3 ⬡ — Ready chosen character. They\ncan't quest for the rest of this turn."
+    },
+    {
+      "card": "Chernabog's Followers - Creatures of Evil",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Character",
+      "setCode": "3",
+      "catalogId": 472,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "RESTLESS SOULS Whenever this character quests,\nyou may banish them to draw a card."
+    },
+    {
+      "card": "Diablo - Maleficent's Spy",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Character",
+      "setCode": "4",
+      "catalogId": 762,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "SCOUT AHEAD When you play this character, you\nmay look at each opponent's hand."
+    },
+    {
+      "card": "Ursula's Trickery",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Action",
+      "setCode": "4",
+      "catalogId": 787,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "action-effect": 1
+      },
+      "printedText": "Each opponent may choose and discard a card. For\neach opponent who doesn't, you draw a card."
+    },
+    {
+      "card": "Diablo - Obedient Raven",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Character",
+      "setCode": "6",
+      "catalogId": 1248,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "FLY, MY PET! When this character is banished,\nyou may draw a card."
+    },
+    {
+      "card": "Has Set My Heaaaaaaart...",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Action",
+      "setCode": "3",
+      "catalogId": 530,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 2 or more can ⟳ to sing this\nsong for free.)\nBanish chosen item."
+    },
+    {
+      "card": "Ursula - Deceiver",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Character",
+      "setCode": "9",
+      "catalogId": 2026,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "YOU'LL NEVER EVEN MISS IT When you play this\ncharacter, chosen opponent reveals their hand\nand discards a song card of your choice."
+    },
+    {
+      "card": "Ursula - Mad Sea Witch",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Character",
+      "setCode": "4",
+      "catalogId": 748,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "keyword": 1,
+        "action-effect": 0
+      },
+      "printedText": "Challenger +2 (While challenging, this character\ngets +2 ¤.)"
+    },
+    {
+      "card": "It's Gonna Be Great!",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Action",
+      "setCode": "13",
+      "catalogId": 3109,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 2 or more can ⟳ to sing this\nsong for free.)\nReady chosen character. They can't quest for the rest\nof this turn."
+    },
+    {
+      "card": "Milo Thatch - Undaunted Scholar",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Character",
+      "setCode": "7",
+      "catalogId": 1578,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "I'M YOUR GUY Whenever you play an action, you\nmay give chosen character +2 ¤ this turn."
+    },
+    {
+      "card": "DunBroch Family Tapestry",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Item",
+      "setCode": "12",
+      "catalogId": 2943,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "activated": 1,
+        "action-effect": 0
+      },
+      "printedText": "TORN APART This item enters play exerted.\nMEND THE BOND ⟳, Banish this item — Each\nplayer shuffles all character cards from their\ndiscard into their deck."
+    },
+    {
+      "card": "Airfoil",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Item",
+      "setCode": "3",
+      "catalogId": 533,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "activated": 1,
+        "action-effect": 0
+      },
+      "printedText": "I GOT TO BE GOING ⟳ — If you've played 2 or more\nactions this turn, draw a card."
+    },
+    {
+      "card": "Strike a Good Match",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Action",
+      "setCode": "11",
+      "catalogId": 2557,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 2 or more can ⟳ to sing this\nsong for free.)\nDraw 2 cards, then choose and discard a card."
+    },
+    {
+      "card": "Powerline - Taking the Stage",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Character",
+      "setCode": "9",
+      "catalogId": 2045,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "keyword": 1,
+        "action-effect": 0
+      },
+      "printedText": "Singer 4 (This character counts as cost 4 to sing songs.)"
+    },
+    {
+      "card": "Signed Contract",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Item",
+      "setCode": "9",
+      "catalogId": 2037,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "FINE PRINT Whenever an opponent plays a song, you\nmay draw a card."
+    },
+    {
+      "card": "Archimedes - Resourceful Owl",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Character",
+      "setCode": "8",
+      "catalogId": 1935,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "triggered": 2,
+        "action-effect": 0
+      },
+      "printedText": "YOU DON'T NEED THAT When you play this\ncharacter, you may banish chosen item.\nNOW, THAT'S NOT BAD During your turn,\nwhenever an item is banished, you may draw a\ncard, then choose and discard a card."
+    },
+    {
+      "card": "Mushu - Stealthy Dragon",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Character",
+      "setCode": "13",
+      "catalogId": 3588,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "Evasive (Only characters with Evasive can\nchallenge this character.)\nTIP THE SCALES Whenever this character quests,\nif an opponent has more cards in their hand than\nyou, you may draw a card."
+    },
+    {
+      "card": "Friends on the Other Side",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Action",
+      "setCode": "1",
+      "catalogId": 64,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 3 or more can ⟳ to sing this song\nfor free.)\nDraw 2 cards."
+    },
+    {
+      "card": "Dr. Facilier - Remarkable Gentleman",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Character",
+      "setCode": "1",
+      "catalogId": 39,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "DREAMS MADE REAL Whenever you play a\nsong, you may look at the top 2 cards of your\ndeck. Put one on the top of your deck and the\nother on the bottom."
+    },
+    {
+      "card": "The Islands I Pulled From the Sea",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Action",
+      "setCode": "6",
+      "catalogId": 1415,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 3 or more can ⟳ to sing this\nsong for free.)\nSearch your deck for a location card, reveal that\ncard to all players, and put it into your hand. Then,\nshuffle your deck."
+    },
+    {
+      "card": "Owl Island - Secluded Entrance",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Location",
+      "setCode": "6",
+      "catalogId": 1301,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "TEAMWORK For each character you have here, you pay 1 ⬡ less for the first\naction you play each turn.\nA LOT TO LEARN Whenever you play a second action in a turn, gain 3 lore."
+    },
+    {
+      "card": "Mother Knows Best",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Action",
+      "setCode": "9",
+      "catalogId": 2035,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 3 or more can ⟳ to sing this\nsong for free.)\nReturn chosen character to their player's hand."
+    },
+    {
+      "card": "The Boss is on a Roll",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Action",
+      "setCode": "3",
+      "catalogId": 499,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 3 or more can ⟳ to sing this song for\nfree.)\nLook at the top 5 cards of your deck. Put any number of them\non the top or the bottom of your deck in any order. Gain 1 lore."
+    },
+    {
+      "card": "Ursula - Deceiver of All",
+      "copies": 4,
+      "ink": "Emerald",
+      "type": "Character",
+      "setCode": "3",
+      "catalogId": 648,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "WHAT A DEAL Whenever this character sings a song,\nyou may play that song again from your discard for\nfree. If you do, put that card on the bottom of your\ndeck instead of into your discard."
+    },
+    {
+      "card": "Diablo - Devoted Herald",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Character",
+      "setCode": "4",
+      "catalogId": 902,
+      "abilityRecords": 3,
+      "abilityTypes": {
+        "keyword": 2,
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "Shift: Discard an action card (You may discard an action card\nto play this on top of one of your characters named Diablo.)\nEvasive (Only characters with Evasive can challenge this\ncharacter.)\nCIRCLE FAR AND WIDE During each opponent's turn,\nwhenever they draw a card while this character is exerted,\nyou may draw a card."
+    },
+    {
+      "card": "Stand Out",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Action",
+      "setCode": "9",
+      "catalogId": 2167,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 3 or more can ⟳ to sing this\nsong for free.)\nChosen character gets +3 ¤ and gains Evasive until\nthe start of your next turn. (Only characters with\nEvasive can challenge them.)"
+    },
+    {
+      "card": "Fragile as a Flower",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Action",
+      "setCode": "10",
+      "catalogId": 2254,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 3 or more can ⟳ to sing this\nsong for free.)\nDraw a card. Exert chosen character with cost 2 or\nless. They can't ready at the start of their next turn."
+    },
+    {
+      "card": "Wildcat - Mechanic",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Character",
+      "setCode": "9",
+      "catalogId": 2027,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "activated": 1,
+        "action-effect": 0
+      },
+      "printedText": "Evasive (Only characters with Evasive can\nchallenge this character.)\nDISASSEMBLE ⟳ — Banish chosen item."
+    },
+    {
+      "card": "Tigger - In the Crow's Nest",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Character",
+      "setCode": "6",
+      "catalogId": 1414,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "Evasive (Only characters with Evasive can\nchallenge this character.)\nSWASH YOUR BUCKLES Whenever you play an\naction, this character gets +1 ¤ and +1 ◊ this\nturn."
+    },
+    {
+      "card": "Max Goof - Rebellious Teen",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Character",
+      "setCode": "9",
+      "catalogId": 2011,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "PERSONAL SOUNDTRACK When you play this\ncharacter, you may pay 1 ⬡ to return a song card\nwith cost 3 or less from your discard to your hand."
+    },
+    {
+      "card": "Ariel - Adventurous Collector",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Character",
+      "setCode": "9",
+      "catalogId": 2150,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "Evasive\nINSPIRING VOICE Whenever you play a song,\nchosen character of yours gains Evasive until\nthe start of your next turn."
+    },
+    {
+      "card": "Marching Off to Battle",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Action",
+      "setCode": "11",
+      "catalogId": 2592,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 4 or more can ⟳ to sing this\nsong for free.)\nIf a character was banished this turn, draw 2 cards."
+    },
+    {
+      "card": "Education or Elimination",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Action",
+      "setCode": "11",
+      "catalogId": 2560,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 4 or more can ⟳ to sing this song\nfor free.)\nChoose one:\n• Draw a card. Chosen character of yours gets +1 ◊ and gains\nEvasive until the start of your next turn. (Only characters\nwith Evasive can challenge them.)\n• Banish chosen damaged character."
+    },
+    {
+      "card": "Noi - Acrobatic Baby",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Character",
+      "setCode": "4",
+      "catalogId": 810,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "FANCY FOOTWORK Whenever you play an action,\nthis character takes no damage from challenges\nthis turn."
+    },
+    {
+      "card": "Be King Undisputed",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Action",
+      "setCode": "9",
+      "catalogId": 2170,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 4 or more can ⟳ to sing this\nsong for free.)\nEach opponent chooses and banishes one of their\ncharacters."
+    },
+    {
+      "card": "Fang - River City",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Location",
+      "setCode": "3",
+      "catalogId": 537,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 0
+      },
+      "printedText": "SURROUNDED BY WATER Characters gain Ward and Evasive while here. (Opponents can't\nchoose them except to challenge. Only characters with Evasive can challenge them.)"
+    },
+    {
+      "card": "Source of the Vine",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Item",
+      "setCode": "13",
+      "catalogId": 3043,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "triggered": 1,
+        "activated": 1,
+        "action-effect": 0
+      },
+      "printedText": "SIPHON Whenever an opposing character quests, you\ngain 1 lore unless their player pays 1 ⬡.\nRADIANT BLOOM ⟳, 2 ⬡ — Gain 1 lore."
+    },
+    {
+      "card": "Colors of the Wind",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Action",
+      "setCode": "11",
+      "catalogId": 2691,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "action-effect": 1
+      },
+      "printedText": "Each player reveals the top card of their deck. Draw a\ncard for each different ink symbol on cards revealed\nthis way."
+    },
+    {
+      "card": "Vincenzo Santorini - On the Run",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Character",
+      "setCode": "12",
+      "catalogId": 2839,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "static": 1,
+        "action-effect": 0
+      },
+      "printedText": "Evasive (Only characters with Evasive can\nchallenge this character.)\nNEUTRALIZE Opposing items can't ready at the\nstart of their players' turns."
+    },
+    {
+      "card": "You're Welcome",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Action",
+      "setCode": "5",
+      "catalogId": 1169,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 4 or more can ⟳ to sing this\nsong for free.)\nShuffle chosen character, item, or location into\ntheir player's deck. That player draws 2 cards."
+    },
+    {
+      "card": "Scrooge McDuck - Ebenezer Scrooge",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Character",
+      "setCode": "11",
+      "catalogId": 2587,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "triggered": 2,
+        "action-effect": 0
+      },
+      "printedText": "PAYMENT DUE Whenever this character quests,\neach opponent loses 1 lore. Draw a card for each 1\nlore lost this way.\nFORECLOSURE At the end of your turn, if an\nopponent has 0 lore, you gain 1 lore."
+    },
+    {
+      "card": "The Muses - Proclaimers of Heroes",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Character",
+      "setCode": "4",
+      "catalogId": 781,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "Ward (Opponents can't choose this character\nexcept to challenge.)\nTHE GOSPEL TRUTH Whenever you play a song,\nyou may return chosen character with 2 ¤ or\nless to their player's hand."
+    },
+    {
+      "card": "We Don't Talk About Bruno",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Action",
+      "setCode": "4",
+      "catalogId": 904,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 5 or more can ⟳ to sing this song\nfor free.)\nReturn chosen character to their player's hand, then that\nplayer discards a card at random."
+    },
+    {
+      "card": "Ursula - Whisper of Vanessa",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Character",
+      "setCode": "10",
+      "catalogId": 2248,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "static": 1,
+        "action-effect": 0
+      },
+      "printedText": "Boost 1 ⬡ (Once during your turn, you may pay\n1 ⬡ to put the top card of your deck facedown\nunder this character.)\nSLIPPERY SPELL While there's a card under this\ncharacter, she gets +1 ◊ and gains Evasive. (Only\ncharacters with Evasive can challenge them.)"
+    },
+    {
+      "card": "Ursula - Voice Stealer",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Character",
+      "setCode": "9",
+      "catalogId": 1980,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "SING FOR ME When you play this character, exert\nchosen opposing ready character. Then, you may\nplay a song with cost equal to or less than the\nexerted character's cost for free."
+    },
+    {
+      "card": "Mama Odie - Solitary Sage",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Character",
+      "setCode": "6",
+      "catalogId": 1256,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "I'VE GOT TO DO EVERYTHING AROUND HERE\nWhenever you play a song, you may move up to\n2 damage counters from chosen character to\nchosen opposing character."
+    },
+    {
+      "card": "Lady Tremaine - Wicked Stepmother",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Character",
+      "setCode": "1",
+      "catalogId": 85,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "DO IT AGAIN! When you play this character,\nyou may return an action card from your discard\nto your hand."
+    },
+    {
+      "card": "Maui - Half-Shark",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Character",
+      "setCode": "6",
+      "catalogId": 1323,
+      "abilityRecords": 3,
+      "abilityTypes": {
+        "keyword": 1,
+        "triggered": 2,
+        "action-effect": 0
+      },
+      "printedText": "Evasive (Only characters with Evasive can challenge this\ncharacter.)\nCHEEEEHOOOO! Whenever this character challenges\nanother character, you may return an action card from\nyour discard to your hand.\nWAYFINDING Whenever you play an action, gain 1 lore."
+    },
+    {
+      "card": "A Pirate's Life",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Action",
+      "setCode": "9",
+      "catalogId": 2068,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "action-effect": 1
+      },
+      "printedText": "Sing Together 6 (Any number of your or your teammates'\ncharacters with total cost 6 or more may ⟳ to sing this song\nfor free.)\nEach opponent loses 2 lore. You gain 2 lore."
+    },
+    {
+      "card": "With a Few Good Friends",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Action",
+      "setCode": "13",
+      "catalogId": 3574,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "action-effect": 1
+      },
+      "printedText": "Sing Together 6 (Any number of your or your\nteammates' characters with total cost 6 or more may\n⟳ to sing this song for free.)\nChosen player draws a card for each different ink type\nof characters you have in play."
+    },
+    {
+      "card": "Ursula - Power Hungry",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Character",
+      "setCode": "1",
+      "catalogId": 59,
+      "abilityRecords": 1,
+      "abilityTypes": {
+        "triggered": 1,
+        "action-effect": 0
+      },
+      "printedText": "IT'S TOO EASY! When you play this character,\neach opponent loses 1 lore. You may draw a card\nfor each 1 lore lost this way."
+    },
+    {
+      "card": "Be Prepared",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Action",
+      "setCode": "1",
+      "catalogId": 128,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "static": 1,
+        "action-effect": 1
+      },
+      "printedText": "(A character with cost 7 or more can ⟳ to sing this\nsong for free.)\nBanish all characters."
+    },
+    {
+      "card": "Nothing We Won't Do",
+      "copies": 1,
+      "ink": "Ruby",
+      "type": "Action",
+      "setCode": "8",
+      "catalogId": 1811,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "action-effect": 1
+      },
+      "printedText": "Sing Together 8 (Any number of your or your\nteammates' characters with total cost 8 or more may\n⟳ to sing this song for free.)\nReady all your characters. For the rest of this turn,\nthey take no damage from challenges and can't quest."
+    },
+    {
+      "card": "Under the Sea",
+      "copies": 1,
+      "ink": "Emerald",
+      "type": "Action",
+      "setCode": "9",
+      "catalogId": 2033,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "action-effect": 1
+      },
+      "printedText": "Sing Together 8 (Any number of your or your teammates'\ncharacters with total cost 8 or more may ⟳ to sing this song\nfor free.)\nPut all opposing characters with 2 ¤ or less on the bottom of\ntheir players' decks in any order."
+    },
+    {
+      "card": "Fantastical and Magical",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Action",
+      "setCode": "8",
+      "catalogId": 1876,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "action-effect": 1
+      },
+      "printedText": "Sing Together 9 (Any number of your or your\nteammates' characters with total cost 9 or more\nmay ⟳ to sing this song for free.)\nFor each character that sang this song, draw a\ncard and gain 1 lore."
+    },
+    {
+      "card": "Second Star to the Right",
+      "copies": 1,
+      "ink": "Amethyst",
+      "type": "Action",
+      "setCode": "9",
+      "catalogId": 1996,
+      "abilityRecords": 2,
+      "abilityTypes": {
+        "keyword": 1,
+        "action-effect": 1
+      },
+      "printedText": "Sing Together 10 (Any number of your or your\nteammates' characters with total cost 10 or more may\n⟳ to sing this song for free.)\nChosen player draws 5 cards."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "workflowVersion": "1.0",
+  "lastUpdated": "2026-12-11",
+  "activeBuild": "Coconut Arena v1.9.373 \u2014 Activated Choice / Morph Shift / Mulan / Diablo Fix",
+  "activeBuildFile": "arena-current.html",
+  "browserRunner": "Playwright + Firefox",
+  "chromium": "excluded: prior ERR_BLOCKED_BY_ADMINISTRATOR; do not bypass policy",
+  "firefoxEnvironmentSmoke": "PASS \u2014 standalone fixture only; not Arena UI certification",
+  "arenaUiStartupTests": "NOT_RUN",
+  "ursula": {
+    "deckInstances": 60,
+    "uniqueCards": 57,
+    "abilityRecords": 94,
+    "runtime": {
+      "passed": 0,
+      "failed": 0,
+      "blocked": 0,
+      "notRun": 94
+    },
+    "fourPlayerMatch": "NOT_RUN against v1.9.373"
+  },
+  "openBugs": [
+    "ARENA-BUG-001",
+    "ARENA-BUG-002",
+    "ARENA-BUG-003",
+    "ARENA-BUG-004",
+    "ARENA-BUG-005",
+    "ARENA-BUG-006",
+    "ARENA-BUG-007",
+    "ARENA-BUG-008"
+  ],
+  "nextSteps": [
+    "Run a real four-player Firefox match against v1.9.373 and verify bot activated choices never appear as human choices",
+    "Verify Tinker Bell \u2014 Giant Fairy shifts onto Morph \u2014 Little Imitator in the actual UI",
+    "Verify Mulan \u2014 Elite Archer Shift bonus and Diablo \u2014 Maleficent\u2019s Spy hand inspection in a live match",
+    "Export the next game report and inspect the new performance timing snapshot to separate compute time from choice wait time",
+    "Revalidate and execute the 94 Ursula ability records in batches of 10 with durable checkpoints",
+    "Fix and retest all remaining open bugs, then certify the Ursula four-player match through a genuine victory"
+  ],
+  "sandbox": {
+    "provider": "Vercel",
+    "project": "coconut_arena",
+    "namedSandbox": "ursula-playwright-firefox",
+    "workspacePath": "/vercel/ursula-playwright/project",
+    "state": "persistent named sandbox; automatic snapshots; retain latest 5 snapshots (7-day expiry each)",
+    "playwright": "@playwright/test installed",
+    "browser": "Firefox installed and launched successfully against a standalone data URL",
+    "testDiscovery": "PASS \u2014 2 Firefox test cases listed",
+    "arenaFilesStaged": "NO \u2014 current Arena source and deck ledger are preserved in the Library package but not yet copied into the remote sandbox"
+  },
+  "workspaceValidation": {
+    "result": "PASS \u2014 source syntax 111/111, core engine regressions 489/489, targeted v1.9.373 regressions 13/13",
+    "note": "Node VM execution of Arena source; not a real Firefox UI or live-match certification."
+  },
+  "validation": {
+    "inlineJavaScriptSyntax": {
+      "passed": 111,
+      "failed": 0,
+      "method": "node --check on every inline script block"
+    },
+    "existingEngineRegressionSuites": {
+      "suiteCount": 13,
+      "passed": 489,
+      "failed": 0,
+      "method": "Arena engine functions executed in Node VM harness"
+    },
+    "targetedRegressionTests": {
+      "passed": 16,
+      "failed": 0,
+      "coverage": [
+        "bot/human Rivera Family Photo activated-choice routing",
+        "bot/human Ursula Cauldron activated-choice routing",
+        "Tinker Bell Shift onto Morph including actual Shift execution and ink payment",
+        "Morph Advanced Mimicry override for Duo Shift including actual execution",
+        "Morph Advanced Mimicry override for Universal Shift",
+        "Mulan normal vs Shift event resolution",
+        "Diablo private-hand inspection privacy",
+        "trigger controller vs event actor separation"
+      ]
+    },
+    "liveFirefoxMatch": "NOT_RUN \u2014 no real four-player Arena match executed against v1.9.373",
+    "performanceMeasurement": "Instrumentation added; actual match timing data not yet collected",
+    "performanceInstrumentation": "Includes bot delay/wait helpers in addition to rendering, trigger, action, bot-turn, and modal timing."
+  },
+  "gameplayFixes": {
+    "activatedChoiceOwnership": "IMPLEMENTED / TARGETED TESTS PASS / LIVE MATCH RETEST PENDING",
+    "tinkerBellMorphShift": "IMPLEMENTED / TARGETED TESTS PASS / LIVE MATCH RETEST PENDING",
+    "mulanEliteArcher": "EXISTING SHIFT-AWARE RESOLVER PRESERVED / TARGETED TESTS PASS / LIVE MATCH RETEST PENDING",
+    "diabloMaleficentsSpy": "PRIVATE-HAND OPERATION VERIFIED IN TARGETED TEST / LIVE MATCH RETEST PENDING",
+    "performancePauses": "TIMING INSTRUMENTATION ADDED / LIVE MEASUREMENT PENDING"
+  },
+  "latestGameReport": {
+    "file": "coconut-arena-game-report-2026-12-11T15-22-03-724Z.json",
+    "arenaVersion": "1.9.367",
+    "rulesEngineVersion": "1.9.189",
+    "round": 13,
+    "turnCount": 49,
+    "totalLogEntries": 506,
+    "winner": "Bot \u00b7 Control"
+  },
+  "sourceSha256": "6d5d1ec8bb49dea8c7712d0192721aac8ec2a8eb87429ea26bbdba738de8a3b7"
+}

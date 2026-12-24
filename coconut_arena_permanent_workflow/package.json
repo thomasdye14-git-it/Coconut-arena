@@ -1,0 +1,16 @@
+{
+  "name": "coconut-arena-certification",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Persistent Playwright/Firefox and rules-engine certification harness for Coconut Arena",
+  "scripts": {
+    "validate": "node scripts/validate-workspace.mjs",
+    "test:firefox": "playwright test --project=firefox",
+    "test:ui": "playwright test --project=firefox tests/startup-ui.spec.mjs",
+    "report": "node scripts/summarize-game-report.mjs",
+    "hash": "node scripts/hash-build.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.0"
+  }
+}

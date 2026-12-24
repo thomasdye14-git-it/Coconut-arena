@@ -1,0 +1,376 @@
+﻿testId,card,copies,ink,cardType,recordIndexForCard,recordType,printedText,plannedScenario,runtimeStatus,assertionStatus,evidence,failureOrBlocker
+URS-001,Will o' the Wisp - Forest Spirit,1,Amethyst,Character,1,triggered,"COME ON OUT When this character is banished
+in a challenge, you may return this card to
+your hand.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-002,Shield of Virtue,1,Ruby,Item,1,activated,"FIREPROOF ⟳, 3 ⬡ — Ready chosen character. They
+can't quest for the rest of this turn.","Pay each printed cost once; choose a legal target; assert cost, target, and resulting state. Negative case: insufficient cost or illegal target.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-003,Chernabog's Followers - Creatures of Evil,1,Amethyst,Character,1,triggered,"RESTLESS SOULS Whenever this character quests,
+you may banish them to draw a card.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-004,Diablo - Maleficent's Spy,1,Emerald,Character,1,triggered,"SCOUT AHEAD When you play this character, you
+may look at each opponent's hand.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-005,Ursula's Trickery,1,Emerald,Action,1,action-effect,"Each opponent may choose and discard a card. For
+each opponent who doesn't, you draw a card.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-006,Diablo - Obedient Raven,1,Amethyst,Character,1,triggered,"FLY, MY PET! When this character is banished,
+you may draw a card.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-007,Has Set My Heaaaaaaart...,1,Emerald,Action,1,static,"(A character with cost 2 or more can ⟳ to sing this
+song for free.)
+Banish chosen item.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-008,Has Set My Heaaaaaaart...,1,Emerald,Action,1,action-effect,"(A character with cost 2 or more can ⟳ to sing this
+song for free.)
+Banish chosen item.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-009,Ursula - Deceiver,1,Emerald,Character,1,triggered,"YOU'LL NEVER EVEN MISS IT When you play this
+character, chosen opponent reveals their hand
+and discards a song card of your choice.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-010,Ursula - Mad Sea Witch,1,Amethyst,Character,1,keyword,"Challenger +2 (While challenging, this character
+gets +2 ¤.)",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-011,It's Gonna Be Great!,1,Ruby,Action,1,static,"(A character with cost 2 or more can ⟳ to sing this
+song for free.)
+Ready chosen character. They can't quest for the rest
+of this turn.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-012,It's Gonna Be Great!,1,Ruby,Action,1,action-effect,"(A character with cost 2 or more can ⟳ to sing this
+song for free.)
+Ready chosen character. They can't quest for the rest
+of this turn.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-013,Milo Thatch - Undaunted Scholar,1,Ruby,Character,1,triggered,"I'M YOUR GUY Whenever you play an action, you
+may give chosen character +2 ¤ this turn.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-014,DunBroch Family Tapestry,1,Amethyst,Item,1,static,"TORN APART This item enters play exerted.
+MEND THE BOND ⟳, Banish this item — Each
+player shuffles all character cards from their
+discard into their deck.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-015,DunBroch Family Tapestry,1,Amethyst,Item,1,activated,"TORN APART This item enters play exerted.
+MEND THE BOND ⟳, Banish this item — Each
+player shuffles all character cards from their
+discard into their deck.","Pay each printed cost once; choose a legal target; assert cost, target, and resulting state. Negative case: insufficient cost or illegal target.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-016,Airfoil,1,Emerald,Item,1,activated,"I GOT TO BE GOING ⟳ — If you've played 2 or more
+actions this turn, draw a card.","Pay each printed cost once; choose a legal target; assert cost, target, and resulting state. Negative case: insufficient cost or illegal target.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-017,Strike a Good Match,1,Emerald,Action,1,static,"(A character with cost 2 or more can ⟳ to sing this
+song for free.)
+Draw 2 cards, then choose and discard a card.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-018,Strike a Good Match,1,Emerald,Action,1,action-effect,"(A character with cost 2 or more can ⟳ to sing this
+song for free.)
+Draw 2 cards, then choose and discard a card.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-019,Powerline - Taking the Stage,1,Ruby,Character,1,keyword,Singer 4 (This character counts as cost 4 to sing songs.),Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-020,Signed Contract,1,Emerald,Item,1,triggered,"FINE PRINT Whenever an opponent plays a song, you
+may draw a card.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-021,Archimedes - Resourceful Owl,1,Emerald,Character,1,triggered,"YOU DON'T NEED THAT When you play this
+character, you may banish chosen item.
+NOW, THAT'S NOT BAD During your turn,
+whenever an item is banished, you may draw a
+card, then choose and discard a card.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-022,Archimedes - Resourceful Owl,1,Emerald,Character,2,triggered,"YOU DON'T NEED THAT When you play this
+character, you may banish chosen item.
+NOW, THAT'S NOT BAD During your turn,
+whenever an item is banished, you may draw a
+card, then choose and discard a card.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-023,Mushu - Stealthy Dragon,1,Emerald,Character,1,keyword,"Evasive (Only characters with Evasive can
+challenge this character.)
+TIP THE SCALES Whenever this character quests,
+if an opponent has more cards in their hand than
+you, you may draw a card.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-024,Mushu - Stealthy Dragon,1,Emerald,Character,1,triggered,"Evasive (Only characters with Evasive can
+challenge this character.)
+TIP THE SCALES Whenever this character quests,
+if an opponent has more cards in their hand than
+you, you may draw a card.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-025,Friends on the Other Side,1,Amethyst,Action,1,static,"(A character with cost 3 or more can ⟳ to sing this song
+for free.)
+Draw 2 cards.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-026,Friends on the Other Side,1,Amethyst,Action,1,action-effect,"(A character with cost 3 or more can ⟳ to sing this song
+for free.)
+Draw 2 cards.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-027,Dr. Facilier - Remarkable Gentleman,1,Amethyst,Character,1,triggered,"DREAMS MADE REAL Whenever you play a
+song, you may look at the top 2 cards of your
+deck. Put one on the top of your deck and the
+other on the bottom.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-028,The Islands I Pulled From the Sea,1,Ruby,Action,1,static,"(A character with cost 3 or more can ⟳ to sing this
+song for free.)
+Search your deck for a location card, reveal that
+card to all players, and put it into your hand. Then,
+shuffle your deck.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-029,The Islands I Pulled From the Sea,1,Ruby,Action,1,action-effect,"(A character with cost 3 or more can ⟳ to sing this
+song for free.)
+Search your deck for a location card, reveal that
+card to all players, and put it into your hand. Then,
+shuffle your deck.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-030,Owl Island - Secluded Entrance,1,Emerald,Location,1,static,"TEAMWORK For each character you have here, you pay 1 ⬡ less for the first
+action you play each turn.
+A LOT TO LEARN Whenever you play a second action in a turn, gain 3 lore.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-031,Owl Island - Secluded Entrance,1,Emerald,Location,1,triggered,"TEAMWORK For each character you have here, you pay 1 ⬡ less for the first
+action you play each turn.
+A LOT TO LEARN Whenever you play a second action in a turn, gain 3 lore.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-032,Mother Knows Best,1,Emerald,Action,1,static,"(A character with cost 3 or more can ⟳ to sing this
+song for free.)
+Return chosen character to their player's hand.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-033,Mother Knows Best,1,Emerald,Action,1,action-effect,"(A character with cost 3 or more can ⟳ to sing this
+song for free.)
+Return chosen character to their player's hand.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-034,The Boss is on a Roll,1,Amethyst,Action,1,static,"(A character with cost 3 or more can ⟳ to sing this song for
+free.)
+Look at the top 5 cards of your deck. Put any number of them
+on the top or the bottom of your deck in any order. Gain 1 lore.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-035,The Boss is on a Roll,1,Amethyst,Action,1,action-effect,"(A character with cost 3 or more can ⟳ to sing this song for
+free.)
+Look at the top 5 cards of your deck. Put any number of them
+on the top or the bottom of your deck in any order. Gain 1 lore.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-036,Ursula - Deceiver of All,4,Emerald,Character,1,triggered,"WHAT A DEAL Whenever this character sings a song,
+you may play that song again from your discard for
+free. If you do, put that card on the bottom of your
+deck instead of into your discard.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-037,Diablo - Devoted Herald,1,Emerald,Character,1,keyword,"Shift: Discard an action card (You may discard an action card
+to play this on top of one of your characters named Diablo.)
+Evasive (Only characters with Evasive can challenge this
+character.)
+CIRCLE FAR AND WIDE During each opponent's turn,
+whenever they draw a card while this character is exerted,
+you may draw a card.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-038,Diablo - Devoted Herald,1,Emerald,Character,2,keyword,"Shift: Discard an action card (You may discard an action card
+to play this on top of one of your characters named Diablo.)
+Evasive (Only characters with Evasive can challenge this
+character.)
+CIRCLE FAR AND WIDE During each opponent's turn,
+whenever they draw a card while this character is exerted,
+you may draw a card.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-039,Diablo - Devoted Herald,1,Emerald,Character,1,triggered,"Shift: Discard an action card (You may discard an action card
+to play this on top of one of your characters named Diablo.)
+Evasive (Only characters with Evasive can challenge this
+character.)
+CIRCLE FAR AND WIDE During each opponent's turn,
+whenever they draw a card while this character is exerted,
+you may draw a card.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-040,Stand Out,1,Emerald,Action,1,static,"(A character with cost 3 or more can ⟳ to sing this
+song for free.)
+Chosen character gets +3 ¤ and gains Evasive until
+the start of your next turn. (Only characters with
+Evasive can challenge them.)",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-041,Stand Out,1,Emerald,Action,1,action-effect,"(A character with cost 3 or more can ⟳ to sing this
+song for free.)
+Chosen character gets +3 ¤ and gains Evasive until
+the start of your next turn. (Only characters with
+Evasive can challenge them.)","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-042,Fragile as a Flower,1,Amethyst,Action,1,static,"(A character with cost 3 or more can ⟳ to sing this
+song for free.)
+Draw a card. Exert chosen character with cost 2 or
+less. They can't ready at the start of their next turn.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-043,Fragile as a Flower,1,Amethyst,Action,1,action-effect,"(A character with cost 3 or more can ⟳ to sing this
+song for free.)
+Draw a card. Exert chosen character with cost 2 or
+less. They can't ready at the start of their next turn.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-044,Wildcat - Mechanic,1,Emerald,Character,1,keyword,"Evasive (Only characters with Evasive can
+challenge this character.)
+DISASSEMBLE ⟳ — Banish chosen item.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-045,Wildcat - Mechanic,1,Emerald,Character,1,activated,"Evasive (Only characters with Evasive can
+challenge this character.)
+DISASSEMBLE ⟳ — Banish chosen item.","Pay each printed cost once; choose a legal target; assert cost, target, and resulting state. Negative case: insufficient cost or illegal target.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-046,Tigger - In the Crow's Nest,1,Ruby,Character,1,keyword,"Evasive (Only characters with Evasive can
+challenge this character.)
+SWASH YOUR BUCKLES Whenever you play an
+action, this character gets +1 ¤ and +1 ◊ this
+turn.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-047,Tigger - In the Crow's Nest,1,Ruby,Character,1,triggered,"Evasive (Only characters with Evasive can
+challenge this character.)
+SWASH YOUR BUCKLES Whenever you play an
+action, this character gets +1 ¤ and +1 ◊ this
+turn.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-048,Max Goof - Rebellious Teen,1,Emerald,Character,1,triggered,"PERSONAL SOUNDTRACK When you play this
+character, you may pay 1 ⬡ to return a song card
+with cost 3 or less from your discard to your hand.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-049,Ariel - Adventurous Collector,1,Ruby,Character,1,keyword,"Evasive
+INSPIRING VOICE Whenever you play a song,
+chosen character of yours gains Evasive until
+the start of your next turn.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-050,Ariel - Adventurous Collector,1,Ruby,Character,1,triggered,"Evasive
+INSPIRING VOICE Whenever you play a song,
+chosen character of yours gains Evasive until
+the start of your next turn.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-051,Marching Off to Battle,1,Ruby,Action,1,static,"(A character with cost 4 or more can ⟳ to sing this
+song for free.)
+If a character was banished this turn, draw 2 cards.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-052,Marching Off to Battle,1,Ruby,Action,1,action-effect,"(A character with cost 4 or more can ⟳ to sing this
+song for free.)
+If a character was banished this turn, draw 2 cards.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-053,Education or Elimination,1,Emerald,Action,1,static,"(A character with cost 4 or more can ⟳ to sing this song
+for free.)
+Choose one:
+• Draw a card. Chosen character of yours gets +1 ◊ and gains
+Evasive until the start of your next turn. (Only characters
+with Evasive can challenge them.)
+• Banish chosen damaged character.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-054,Education or Elimination,1,Emerald,Action,1,action-effect,"(A character with cost 4 or more can ⟳ to sing this song
+for free.)
+Choose one:
+• Draw a card. Chosen character of yours gets +1 ◊ and gains
+Evasive until the start of your next turn. (Only characters
+with Evasive can challenge them.)
+• Banish chosen damaged character.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-055,Noi - Acrobatic Baby,1,Ruby,Character,1,triggered,"FANCY FOOTWORK Whenever you play an action,
+this character takes no damage from challenges
+this turn.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-056,Be King Undisputed,1,Ruby,Action,1,static,"(A character with cost 4 or more can ⟳ to sing this
+song for free.)
+Each opponent chooses and banishes one of their
+characters.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-057,Be King Undisputed,1,Ruby,Action,1,action-effect,"(A character with cost 4 or more can ⟳ to sing this
+song for free.)
+Each opponent chooses and banishes one of their
+characters.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-058,Fang - River City,1,Emerald,Location,1,static,"SURROUNDED BY WATER Characters gain Ward and Evasive while here. (Opponents can't
+choose them except to challenge. Only characters with Evasive can challenge them.)",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-059,Source of the Vine,1,Amethyst,Item,1,triggered,"SIPHON Whenever an opposing character quests, you
+gain 1 lore unless their player pays 1 ⬡.
+RADIANT BLOOM ⟳, 2 ⬡ — Gain 1 lore.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-060,Source of the Vine,1,Amethyst,Item,1,activated,"SIPHON Whenever an opposing character quests, you
+gain 1 lore unless their player pays 1 ⬡.
+RADIANT BLOOM ⟳, 2 ⬡ — Gain 1 lore.","Pay each printed cost once; choose a legal target; assert cost, target, and resulting state. Negative case: insufficient cost or illegal target.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-061,Colors of the Wind,1,Amethyst,Action,1,action-effect,"Each player reveals the top card of their deck. Draw a
+card for each different ink symbol on cards revealed
+this way.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-062,Vincenzo Santorini - On the Run,1,Ruby,Character,1,keyword,"Evasive (Only characters with Evasive can
+challenge this character.)
+NEUTRALIZE Opposing items can't ready at the
+start of their players' turns.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-063,Vincenzo Santorini - On the Run,1,Ruby,Character,1,static,"Evasive (Only characters with Evasive can
+challenge this character.)
+NEUTRALIZE Opposing items can't ready at the
+start of their players' turns.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-064,You're Welcome,1,Emerald,Action,1,static,"(A character with cost 4 or more can ⟳ to sing this
+song for free.)
+Shuffle chosen character, item, or location into
+their player's deck. That player draws 2 cards.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-065,You're Welcome,1,Emerald,Action,1,action-effect,"(A character with cost 4 or more can ⟳ to sing this
+song for free.)
+Shuffle chosen character, item, or location into
+their player's deck. That player draws 2 cards.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-066,Scrooge McDuck - Ebenezer Scrooge,1,Ruby,Character,1,triggered,"PAYMENT DUE Whenever this character quests,
+each opponent loses 1 lore. Draw a card for each 1
+lore lost this way.
+FORECLOSURE At the end of your turn, if an
+opponent has 0 lore, you gain 1 lore.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-067,Scrooge McDuck - Ebenezer Scrooge,1,Ruby,Character,2,triggered,"PAYMENT DUE Whenever this character quests,
+each opponent loses 1 lore. Draw a card for each 1
+lore lost this way.
+FORECLOSURE At the end of your turn, if an
+opponent has 0 lore, you gain 1 lore.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-068,The Muses - Proclaimers of Heroes,1,Emerald,Character,1,keyword,"Ward (Opponents can't choose this character
+except to challenge.)
+THE GOSPEL TRUTH Whenever you play a song,
+you may return chosen character with 2 ¤ or
+less to their player's hand.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-069,The Muses - Proclaimers of Heroes,1,Emerald,Character,1,triggered,"Ward (Opponents can't choose this character
+except to challenge.)
+THE GOSPEL TRUTH Whenever you play a song,
+you may return chosen character with 2 ¤ or
+less to their player's hand.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-070,We Don't Talk About Bruno,1,Emerald,Action,1,static,"(A character with cost 5 or more can ⟳ to sing this song
+for free.)
+Return chosen character to their player's hand, then that
+player discards a card at random.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-071,We Don't Talk About Bruno,1,Emerald,Action,1,action-effect,"(A character with cost 5 or more can ⟳ to sing this song
+for free.)
+Return chosen character to their player's hand, then that
+player discards a card at random.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-072,Ursula - Whisper of Vanessa,1,Amethyst,Character,1,keyword,"Boost 1 ⬡ (Once during your turn, you may pay
+1 ⬡ to put the top card of your deck facedown
+under this character.)
+SLIPPERY SPELL While there's a card under this
+character, she gets +1 ◊ and gains Evasive. (Only
+characters with Evasive can challenge them.)",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-073,Ursula - Whisper of Vanessa,1,Amethyst,Character,1,static,"Boost 1 ⬡ (Once during your turn, you may pay
+1 ⬡ to put the top card of your deck facedown
+under this character.)
+SLIPPERY SPELL While there's a card under this
+character, she gets +1 ◊ and gains Evasive. (Only
+characters with Evasive can challenge them.)",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-074,Ursula - Voice Stealer,1,Amethyst,Character,1,triggered,"SING FOR ME When you play this character, exert
+chosen opposing ready character. Then, you may
+play a song with cost equal to or less than the
+exerted character's cost for free.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-075,Mama Odie - Solitary Sage,1,Amethyst,Character,1,triggered,"I'VE GOT TO DO EVERYTHING AROUND HERE
+Whenever you play a song, you may move up to
+2 damage counters from chosen character to
+chosen opposing character.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-076,Lady Tremaine - Wicked Stepmother,1,Emerald,Character,1,triggered,"DO IT AGAIN! When you play this character,
+you may return an action card from your discard
+to your hand.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-077,Maui - Half-Shark,1,Ruby,Character,1,keyword,"Evasive (Only characters with Evasive can challenge this
+character.)
+CHEEEEHOOOO! Whenever this character challenges
+another character, you may return an action card from
+your discard to your hand.
+WAYFINDING Whenever you play an action, gain 1 lore.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-078,Maui - Half-Shark,1,Ruby,Character,1,triggered,"Evasive (Only characters with Evasive can challenge this
+character.)
+CHEEEEHOOOO! Whenever this character challenges
+another character, you may return an action card from
+your discard to your hand.
+WAYFINDING Whenever you play an action, gain 1 lore.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-079,Maui - Half-Shark,1,Ruby,Character,2,triggered,"Evasive (Only characters with Evasive can challenge this
+character.)
+CHEEEEHOOOO! Whenever this character challenges
+another character, you may return an action card from
+your discard to your hand.
+WAYFINDING Whenever you play an action, gain 1 lore.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-080,A Pirate's Life,1,Ruby,Action,1,keyword,"Sing Together 6 (Any number of your or your teammates'
+characters with total cost 6 or more may ⟳ to sing this song
+for free.)
+Each opponent loses 2 lore. You gain 2 lore.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-081,A Pirate's Life,1,Ruby,Action,1,action-effect,"Sing Together 6 (Any number of your or your teammates'
+characters with total cost 6 or more may ⟳ to sing this song
+for free.)
+Each opponent loses 2 lore. You gain 2 lore.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-082,With a Few Good Friends,1,Amethyst,Action,1,keyword,"Sing Together 6 (Any number of your or your
+teammates' characters with total cost 6 or more may
+⟳ to sing this song for free.)
+Chosen player draws a card for each different ink type
+of characters you have in play.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-083,With a Few Good Friends,1,Amethyst,Action,1,action-effect,"Sing Together 6 (Any number of your or your
+teammates' characters with total cost 6 or more may
+⟳ to sing this song for free.)
+Chosen player draws a card for each different ink type
+of characters you have in play.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-084,Ursula - Power Hungry,1,Amethyst,Character,1,triggered,"IT'S TOO EASY! When you play this character,
+each opponent loses 1 lore. You may draw a card
+for each 1 lore lost this way.",Trigger condition true; assert effect and target/result. Repeat with trigger condition false; assert no effect.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-085,Be Prepared,1,Ruby,Action,1,static,"(A character with cost 7 or more can ⟳ to sing this
+song for free.)
+Banish all characters.",Assert continuous rule/modifier while source is active; remove/disable source and assert the effect ends or updates correctly.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-086,Be Prepared,1,Ruby,Action,1,action-effect,"(A character with cost 7 or more can ⟳ to sing this
+song for free.)
+Banish all characters.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-087,Nothing We Won't Do,1,Ruby,Action,1,keyword,"Sing Together 8 (Any number of your or your
+teammates' characters with total cost 8 or more may
+⟳ to sing this song for free.)
+Ready all your characters. For the rest of this turn,
+they take no damage from challenges and can't quest.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-088,Nothing We Won't Do,1,Ruby,Action,1,action-effect,"Sing Together 8 (Any number of your or your
+teammates' characters with total cost 8 or more may
+⟳ to sing this song for free.)
+Ready all your characters. For the rest of this turn,
+they take no damage from challenges and can't quest.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-089,Under the Sea,1,Emerald,Action,1,keyword,"Sing Together 8 (Any number of your or your teammates'
+characters with total cost 8 or more may ⟳ to sing this song
+for free.)
+Put all opposing characters with 2 ¤ or less on the bottom of
+their players' decks in any order.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-090,Under the Sea,1,Emerald,Action,1,action-effect,"Sing Together 8 (Any number of your or your teammates'
+characters with total cost 8 or more may ⟳ to sing this song
+for free.)
+Put all opposing characters with 2 ¤ or less on the bottom of
+their players' decks in any order.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-091,Fantastical and Magical,1,Amethyst,Action,1,keyword,"Sing Together 9 (Any number of your or your
+teammates' characters with total cost 9 or more
+may ⟳ to sing this song for free.)
+For each character that sang this song, draw a
+card and gain 1 lore.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-092,Fantastical and Magical,1,Amethyst,Action,1,action-effect,"Sing Together 9 (Any number of your or your
+teammates' characters with total cost 9 or more
+may ⟳ to sing this song for free.)
+For each character that sang this song, draw a
+card and gain 1 lore.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-093,Second Star to the Right,1,Amethyst,Action,1,keyword,"Sing Together 10 (Any number of your or your
+teammates' characters with total cost 10 or more may
+⟳ to sing this song for free.)
+Chosen player draws 5 cards.",Exercise the keyword in its relevant rules window (quest/challenge/play/turn boundary); assert legal and illegal cases.,NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.
+URS-094,Second Star to the Right,1,Amethyst,Action,1,action-effect,"Sing Together 10 (Any number of your or your
+teammates' characters with total cost 10 or more may
+⟳ to sing this song for free.)
+Chosen player draws 5 cards.","Resolve the card effect from a legal game state; assert choices, costs, affected players/cards, and final state.",NOT_RUN,NOT_RUN,,Runtime execution not completed; browser startup/navigation did not yield a usable DOM in this environment.

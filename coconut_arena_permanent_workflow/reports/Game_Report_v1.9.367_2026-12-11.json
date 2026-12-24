@@ -1,0 +1,2601 @@
+{
+  "reportType": "Coconut Arena post-game diagnostics",
+  "reportVersion": 1,
+  "arenaVersion": "1.9.367",
+  "rulesEngineVersion": "1.9.189",
+  "exportedAt": "2026-12-11T06:01:04.910Z",
+  "game": {
+    "id": null,
+    "startedAt": null,
+    "round": 10,
+    "turnCount": 36,
+    "winner": "Bot · Control",
+    "players": [
+      {
+        "name": "You",
+        "human": true,
+        "lore": 12,
+        "coconut": "Donald Duck — Fred Honeywell",
+        "handCount": 1,
+        "boardCount": 5,
+        "discardCount": 11,
+        "inkwellCount": 6
+      },
+      {
+        "name": "Bot · Builder",
+        "human": false,
+        "lore": 18,
+        "coconut": "Stitch — Rock Star",
+        "handCount": 1,
+        "boardCount": 1,
+        "discardCount": 8,
+        "inkwellCount": 7
+      },
+      {
+        "name": "Bot · Aggro",
+        "human": false,
+        "lore": 16,
+        "coconut": "Donald Duck — Fred Honeywell",
+        "handCount": 0,
+        "boardCount": 5,
+        "discardCount": 7,
+        "inkwellCount": 6
+      },
+      {
+        "name": "Bot · Control",
+        "human": false,
+        "lore": 25,
+        "coconut": "Ursula — Deceiver of All",
+        "handCount": 2,
+        "boardCount": 4,
+        "discardCount": 4,
+        "inkwellCount": 10
+      }
+    ]
+  },
+  "summary": {
+    "uniqueUnsupportedAbilities": 0,
+    "unsupportedOccurrences": 0,
+    "runtimeErrors": 0,
+    "playerReportedIssues": 3,
+    "relevantLogEntries": 0,
+    "totalLogEntries": 357,
+    "unresolvedAtExport": false
+  },
+  "unsupportedAbilities": [],
+  "runtimeErrors": [],
+  "playerReportedIssues": [
+    {
+      "timestamp": "2026-12-11T05:44:53.995Z",
+      "turn": 9,
+      "round": 3,
+      "player": "You",
+      "cardName": null,
+      "description": "i should not be able to move characters to locations without paying the needed ink to do so unless an ability allows it."
+    },
+    {
+      "timestamp": "2026-12-11T05:46:56.490Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "cardName": null,
+      "description": "i dont think i should have been able to play fred donald duck for a discount he doesnt have a boost ability"
+    },
+    {
+      "timestamp": "2026-12-11T05:51:09.185Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "cardName": null,
+      "description": "the scrooge mcduck is counting cards previously under him even after he was removed from play it should have reset the count"
+    }
+  ],
+  "unresolvedState": {
+    "triggerModalOpen": false,
+    "triggerQueue": [],
+    "actionResolution": null,
+    "pendingWinner": null
+  },
+  "relevantGameLog": [],
+  "fullGameLog": [
+    {
+      "timestamp": "2026-12-11T05:40:21.271Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "Random starting-player selection: Bot · Control."
+    },
+    {
+      "timestamp": "2026-12-11T05:40:21.271Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "All four players drew seven opening cards. Mulligans proceed from the starting player, then clockwise."
+    },
+    {
+      "timestamp": "2026-12-11T05:40:21.271Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "You chose Donald Duck — Fred Honeywell (Emerald). You pay 1 less to use Boost abilities and to play characters or locations with Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:40:21.271Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "Bot · Builder chose Stitch — Rock Star (Amber). (You can have up to 4 copies of Stitch - Rock Star in your deck.) Once during your turn, you may play a character with cost 2 or less from your hand for free. If you have a character named Stitch in play, you may play a character with cost 2 or less from your discard for free instead."
+    },
+    {
+      "timestamp": "2026-12-11T05:40:21.271Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "Bot · Aggro chose Donald Duck — Fred Honeywell (Emerald). You pay 1 less to use Boost abilities and to play characters or locations with Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:40:21.271Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "Bot · Control chose Ursula — Deceiver of All (Emerald). Your characters count as having +1 cost for singing songs. Your characters named Ursula count as having +2 cost instead."
+    },
+    {
+      "timestamp": "2026-12-11T05:40:21.271Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "167/167 distinct cards matched; artwork found for 167/167."
+    },
+    {
+      "timestamp": "2026-12-11T05:40:21.271Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "Bot · Control altered their hand and replaced 2 card(s)."
+    },
+    {
+      "timestamp": "2026-12-11T05:41:05.411Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "You altered your opening hand and replaced 2 card(s). Your deck was shuffled."
+    },
+    {
+      "timestamp": "2026-12-11T05:41:05.412Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "Bot · Builder altered their hand and replaced 1 card(s)."
+    },
+    {
+      "timestamp": "2026-12-11T05:41:05.592Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "Bot · Aggro kept their opening hand."
+    },
+    {
+      "timestamp": "2026-12-11T05:41:05.784Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "All mulligans are complete. Bot · Control is first; their first turn skips the draw step."
+    },
+    {
+      "timestamp": "2026-12-11T05:41:05.784Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "Turn order: Bot · Control → You → Bot · Builder → Bot · Aggro."
+    },
+    {
+      "timestamp": "2026-12-11T05:41:06.323Z",
+      "turn": 0,
+      "round": 1,
+      "player": "Bot · Control",
+      "message": "Bot · Control inks Strike a Good Match."
+    },
+    {
+      "timestamp": "2026-12-11T05:41:06.496Z",
+      "turn": 1,
+      "round": 1,
+      "player": "You",
+      "message": "Your turn begins: Ready step complete; 0 permanent inkwell ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:41:52.049Z",
+      "turn": 1,
+      "round": 1,
+      "player": "You",
+      "message": "You put Recovered Page into your inkwell. Permanent ink: 1/1. Ink drops: 0."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:06.624Z",
+      "turn": 1,
+      "round": 1,
+      "player": "You",
+      "message": "You played Scrooge McDuck - Ghostly Ebenezer ready for 1 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:08.463Z",
+      "turn": 2,
+      "round": 1,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:09.301Z",
+      "turn": 2,
+      "round": 1,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder inks The Horseman Strikes!."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:09.536Z",
+      "turn": 2,
+      "round": 1,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Pocahontas - Guiding the Tribe for free using Stitch Coconut."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:09.537Z",
+      "turn": 2,
+      "round": 1,
+      "player": "Bot · Builder",
+      "message": "Trigger detected: Pocahontas - Guiding the Tribe · STAY CLOSE — When played (Bot · Builder)."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:09.537Z",
+      "turn": 2,
+      "round": 1,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder uses Stitch — Rock Star to play Pocahontas - Guiding the Tribe from their hand for free."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:23.476Z",
+      "turn": 2,
+      "round": 1,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Maleficent - Exultant Spellcaster for free using Pocahontas - Guiding the Tribe."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:23.478Z",
+      "turn": 2,
+      "round": 1,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder resolved Pocahontas - Guiding the Tribe's trigger using v1996FreePlay."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:23.767Z",
+      "turn": 3,
+      "round": 1,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:24.786Z",
+      "turn": 3,
+      "round": 1,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro inks Only So Much Room."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:25.035Z",
+      "turn": 3,
+      "round": 1,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Emily Quackfaster - Level-Headed Librarian."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:25.037Z",
+      "turn": 3,
+      "round": 1,
+      "player": "Bot · Aggro",
+      "message": "Trigger detected: Emily Quackfaster - Level-Headed Librarian · RECOMMENDED READING — When played (Bot · Aggro)."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:28.328Z",
+      "turn": 3,
+      "round": 1,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro resolved Emily Quackfaster - Level-Headed Librarian's trigger using donaldTopUnderBoostChoice."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:28.622Z",
+      "turn": 4,
+      "round": 2,
+      "player": "Bot · Control",
+      "message": "Bot · Control's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:29.978Z",
+      "turn": 4,
+      "round": 2,
+      "player": "Bot · Control",
+      "message": "Bot · Control inks Making Magic."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:30.195Z",
+      "turn": 4,
+      "round": 2,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays Go the Distance for 2 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:31.987Z",
+      "turn": 4,
+      "round": 2,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolves action: draw 1 card."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:31.987Z",
+      "turn": 4,
+      "round": 2,
+      "player": "Bot · Control",
+      "message": "Bot · Control puts Go the Distance into their discard after resolving its action effect."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:32.274Z",
+      "turn": 5,
+      "round": 2,
+      "player": "You",
+      "message": "Your turn begins: Ready step complete; 1 permanent inkwell ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:36.562Z",
+      "turn": 5,
+      "round": 2,
+      "player": "You",
+      "message": "You put Bambi - Ethereal Fawn into your inkwell. Permanent ink: 2/2. Ink drops: 0."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:45.660Z",
+      "turn": 5,
+      "round": 2,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Scrooge McDuck - Ghostly Ebenezer using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:42:45.665Z",
+      "turn": 5,
+      "round": 2,
+      "player": "You",
+      "message": "You activates Scrooge McDuck - Ghostly Ebenezer: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:04.966Z",
+      "turn": 5,
+      "round": 2,
+      "player": "You",
+      "message": "You played Hundred Acre Island - Pooh's Home ready for 1 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:10.080Z",
+      "turn": 5,
+      "round": 2,
+      "player": "You",
+      "message": "You moves Scrooge McDuck - Ghostly Ebenezer to Hundred Acre Island - Pooh's Home for 0 ink. Its location now has Resist 0 from the John Silver Coconut."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:12.537Z",
+      "turn": 5,
+      "round": 2,
+      "player": "You",
+      "message": "You quests with Scrooge McDuck - Ghostly Ebenezer for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:13.658Z",
+      "turn": 6,
+      "round": 2,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:14.550Z",
+      "turn": 6,
+      "round": 2,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder inks I Won't Give In."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:14.772Z",
+      "turn": 6,
+      "round": 2,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Kuzco - Wanted Llama for free using Stitch Coconut."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:14.776Z",
+      "turn": 6,
+      "round": 2,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder uses Stitch — Rock Star to play Kuzco - Wanted Llama from their hand for free."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:15.215Z",
+      "turn": 6,
+      "round": 2,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Piglet - Pooh Pirate Captain."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:24.503Z",
+      "turn": 6,
+      "round": 2,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Pocahontas - Guiding the Tribe for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:24.753Z",
+      "turn": 6,
+      "round": 2,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Maleficent - Exultant Spellcaster for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:24.985Z",
+      "turn": 7,
+      "round": 2,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:27.370Z",
+      "turn": 7,
+      "round": 2,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro inks Wrong Lever!."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:30.878Z",
+      "turn": 7,
+      "round": 2,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Rapunzel - Ready for Adventure."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:34.117Z",
+      "turn": 7,
+      "round": 2,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro quests with Emily Quackfaster - Level-Headed Librarian for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:34.339Z",
+      "turn": 8,
+      "round": 3,
+      "player": "Bot · Control",
+      "message": "Bot · Control's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:40.364Z",
+      "turn": 8,
+      "round": 3,
+      "player": "Bot · Control",
+      "message": "Bot · Control inks Another Tale to Spin."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:44.709Z",
+      "turn": 8,
+      "round": 3,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays Captain Hook - Underhanded."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:46.738Z",
+      "turn": 9,
+      "round": 3,
+      "player": "You",
+      "message": "Your turn begins: Ready step complete; 2 permanent inkwell ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:43:53.844Z",
+      "turn": 9,
+      "round": 3,
+      "player": "You",
+      "message": "You put Minnie Mouse - Mrs. Cratchit into your inkwell. Permanent ink: 3/3. Ink drops: 0."
+    },
+    {
+      "timestamp": "2026-12-11T05:44:00.441Z",
+      "turn": 9,
+      "round": 3,
+      "player": "You",
+      "message": "You played Prince John - Greediest of All ready for 3 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:44:07.763Z",
+      "turn": 9,
+      "round": 3,
+      "player": "You",
+      "message": "You moves Prince John - Greediest of All to Hundred Acre Island - Pooh's Home for 0 ink. Its location now has Resist 0 from the John Silver Coconut."
+    },
+    {
+      "timestamp": "2026-12-11T05:44:53.995Z",
+      "turn": 9,
+      "round": 3,
+      "player": "You",
+      "message": "PLAYER-REPORTED ISSUE · i should not be able to move characters to locations without paying the needed ink to do so unless an ability allows it."
+    },
+    {
+      "timestamp": "2026-12-11T05:44:58.041Z",
+      "turn": 9,
+      "round": 3,
+      "player": "You",
+      "message": "You quests with Scrooge McDuck - Ghostly Ebenezer for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:44:59.053Z",
+      "turn": 10,
+      "round": 3,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:00.232Z",
+      "turn": 10,
+      "round": 3,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder inks Never Gonna Let You Cry."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:01.298Z",
+      "turn": 10,
+      "round": 3,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Bruno's Return for 2 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:03.828Z",
+      "turn": 10,
+      "round": 3,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder has no matching card in discard for discardReturn; the rest of the effect continues."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:03.876Z",
+      "turn": 10,
+      "round": 3,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder puts Bruno's Return into their discard after resolving its action effect."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:04.517Z",
+      "turn": 10,
+      "round": 3,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Piglet - Pooh Pirate Captain for 3 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:04.830Z",
+      "turn": 10,
+      "round": 3,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Pocahontas - Guiding the Tribe for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:05.149Z",
+      "turn": 10,
+      "round": 3,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Maleficent - Exultant Spellcaster for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:05.458Z",
+      "turn": 10,
+      "round": 3,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Kuzco - Wanted Llama for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:05.761Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:09.441Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro inks Dodge!."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:15.248Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Hundred Acre Island - Pooh's Home."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:32.638Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Galactic Communicator."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:48.526Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro quests with Rapunzel - Ready for Adventure for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:48.559Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Trigger detected: Rapunzel - Ready for Adventure — When questing (Bot · Aggro)."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:50.763Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro resolved Rapunzel - Ready for Adventure's trigger using p306RapunzelActOfKindness."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:51.222Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro challenges Kuzco - Wanted Llama."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:51.414Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Trigger detected: Kuzco - Wanted Llama · OK, WHERE AM I? — When banished (Bot · Builder)."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:51.443Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Kuzco - Wanted Llama is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:53.166Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Bot · Builder resolves action: draw 1 card."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:53.166Z",
+      "turn": 11,
+      "round": 3,
+      "player": "Bot · Aggro",
+      "message": "Bot · Builder resolved Kuzco - Wanted Llama's trigger using draw."
+    },
+    {
+      "timestamp": "2026-12-11T05:45:53.542Z",
+      "turn": 12,
+      "round": 4,
+      "player": "Bot · Control",
+      "message": "Bot · Control's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:46:01.238Z",
+      "turn": 12,
+      "round": 4,
+      "player": "Bot · Control",
+      "message": "Bot · Control inks He Who Steals and Runs Away."
+    },
+    {
+      "timestamp": "2026-12-11T05:46:05.815Z",
+      "turn": 12,
+      "round": 4,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays Mr. Snoops - Betrayed Partner."
+    },
+    {
+      "timestamp": "2026-12-11T05:46:08.178Z",
+      "turn": 12,
+      "round": 4,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Captain Hook - Underhanded for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:46:08.514Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "Your turn begins: Ready step complete; 3 permanent inkwell ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:46:20.357Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "You played Donald Duck - Fred Honeywell ready for 3 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:46:56.490Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "PLAYER-REPORTED ISSUE · i dont think i should have been able to play fred donald duck for a discount he doesnt have a boost ability"
+    },
+    {
+      "timestamp": "2026-12-11T05:47:13.813Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Scrooge McDuck - Ghostly Ebenezer using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:47:13.857Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "Trigger detected: Donald Duck - Fred Honeywell · SPIRIT OF GIVING — When a card is put under a character or location (You)."
+    },
+    {
+      "timestamp": "2026-12-11T05:47:13.857Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "You activates Scrooge McDuck - Ghostly Ebenezer: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:47:16.690Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Scrooge McDuck - Ghostly Ebenezer with Spirit of Giving."
+    },
+    {
+      "timestamp": "2026-12-11T05:47:16.690Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "You finished resolving Donald Duck - Fred Honeywell's triggered ability."
+    },
+    {
+      "timestamp": "2026-12-11T05:47:37.431Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "Scrooge McDuck - Ghostly Ebenezer challenges Pocahontas - Guiding the Tribe."
+    },
+    {
+      "timestamp": "2026-12-11T05:47:37.717Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "Pocahontas - Guiding the Tribe is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:47:53.230Z",
+      "turn": 13,
+      "round": 4,
+      "player": "You",
+      "message": "You quests with Prince John - Greediest of All for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:47:59.260Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:00.879Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder inks Pocahontas & Meeko - Adventurous Friends."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:01.111Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Rafiki - Shaman of the Savanna for free using Stitch Coconut."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:01.149Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder uses Stitch — Rock Star to play Rafiki - Shaman of the Savanna from their hand for free."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:03.099Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Baloo - von Bruinwald XIII exerted to protect its other characters."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:08.103Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder challenges Prince John - Greediest of All."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:08.421Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "Trigger detected: Donald Duck - Fred Honeywell · WELL WISHES — When banished (You)."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:08.469Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "Prince John - Greediest of All is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:11.574Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "You draws 0 cards for the 0 cards that were under the banished character."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:11.574Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "You finished resolving Donald Duck - Fred Honeywell's triggered ability."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:12.180Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder challenges Rapunzel - Ready for Adventure."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:12.444Z",
+      "turn": 14,
+      "round": 4,
+      "player": "Bot · Builder",
+      "message": "Rapunzel - Ready for Adventure is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:12.833Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:14.403Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro inks Hypnotic Deduction."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:16.195Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Wake Up, Alice! for 1 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:18.409Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro resolves action: return Scrooge McDuck - Ghostly Ebenezer to You's hand."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:18.409Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts Wake Up, Alice! into their discard after resolving its action effect."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:18.731Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Bounce for 2 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:33.956Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro resolves action: return Emily Quackfaster - Level-Headed Librarian to Bot · Aggro's hand."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:33.982Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro resolves action: return Maleficent - Exultant Spellcaster to Bot · Builder's hand."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:33.982Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts Bounce into their discard after resolving its action effect."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:37.478Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro resolves action: return Captain Hook - Underhanded to Bot · Control's hand."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:37.478Z",
+      "turn": 15,
+      "round": 4,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro activates Galactic Communicator: Return chosen character with 2 ¤ or less to their player's hand."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:37.803Z",
+      "turn": 16,
+      "round": 5,
+      "player": "Bot · Control",
+      "message": "Bot · Control's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:39.841Z",
+      "turn": 16,
+      "round": 5,
+      "player": "Bot · Control",
+      "message": "Bot · Control inks Ursula - Deceiver of All."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:41.186Z",
+      "turn": 16,
+      "round": 5,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays Honey Lemon - Testing the Limits."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:41.197Z",
+      "turn": 16,
+      "round": 5,
+      "player": "Bot · Control",
+      "message": "Trigger detected: Honey Lemon - Testing the Limits · ADVANCED CHEMISTRY — When played (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:44.332Z",
+      "turn": 16,
+      "round": 5,
+      "player": "Bot · Control",
+      "message": "Bot · Control has no Item to banish for Honey Lemon - Testing the Limits; the optional effect does nothing."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:44.332Z",
+      "turn": 16,
+      "round": 5,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolved Honey Lemon - Testing the Limits's trigger using banishOwnItemThenDrawAndInkDrop."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:44.727Z",
+      "turn": 16,
+      "round": 5,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Mr. Snoops - Betrayed Partner for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:44.948Z",
+      "turn": 17,
+      "round": 5,
+      "player": "You",
+      "message": "Your turn begins: Ready step complete; 3 permanent inkwell ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:48:52.088Z",
+      "turn": 17,
+      "round": 5,
+      "player": "You",
+      "message": "You played Goofy - Ghost of Jacob Marley ready for 3 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:06.659Z",
+      "turn": 17,
+      "round": 5,
+      "player": "You",
+      "message": "You moves Goofy - Ghost of Jacob Marley to Hundred Acre Island - Pooh's Home for 0 ink. Its location now has Resist 0 from the John Silver Coconut."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:11.274Z",
+      "turn": 17,
+      "round": 5,
+      "player": "You",
+      "message": "You moves Donald Duck - Fred Honeywell to Hundred Acre Island - Pooh's Home for 0 ink. Its location now has Resist 0 from the John Silver Coconut."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:17.050Z",
+      "turn": 17,
+      "round": 5,
+      "player": "You",
+      "message": "You quests with Donald Duck - Fred Honeywell for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:18.899Z",
+      "turn": 18,
+      "round": 5,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:19.952Z",
+      "turn": 18,
+      "round": 5,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder inks Stitch - Rock Star."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:20.142Z",
+      "turn": 18,
+      "round": 5,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Maleficent - Exultant Spellcaster for free using Stitch Coconut."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:20.162Z",
+      "turn": 18,
+      "round": 5,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder uses Stitch — Rock Star to play Maleficent - Exultant Spellcaster from their hand for free."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:20.546Z",
+      "turn": 18,
+      "round": 5,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Lantern."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:25.082Z",
+      "turn": 18,
+      "round": 5,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder gets a 1-ink discount on the next character they play this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:25.082Z",
+      "turn": 18,
+      "round": 5,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder activates Lantern: You pay 1 ⬡ less for the next character you play this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:25.772Z",
+      "turn": 18,
+      "round": 5,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Piglet - Pooh Pirate Captain for 3 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:26.129Z",
+      "turn": 18,
+      "round": 5,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Rafiki - Shaman of the Savanna for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:26.486Z",
+      "turn": 18,
+      "round": 5,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Baloo - von Bruinwald XIII for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:26.798Z",
+      "turn": 19,
+      "round": 5,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:28.415Z",
+      "turn": 19,
+      "round": 5,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro inks Emily Quackfaster - Level-Headed Librarian."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:30.308Z",
+      "turn": 19,
+      "round": 5,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Little John - Impermanent Outlaw."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:41.268Z",
+      "turn": 20,
+      "round": 6,
+      "player": "Bot · Control",
+      "message": "Bot · Control's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:47.768Z",
+      "turn": 20,
+      "round": 6,
+      "player": "Bot · Control",
+      "message": "Bot · Control inks Ursula - Deceiver of All."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:53.656Z",
+      "turn": 20,
+      "round": 6,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays David Xanatos - Charismatic Leader."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:56.525Z",
+      "turn": 20,
+      "round": 6,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Mr. Snoops - Betrayed Partner for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:56.952Z",
+      "turn": 20,
+      "round": 6,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Honey Lemon - Testing the Limits for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:57.030Z",
+      "turn": 20,
+      "round": 6,
+      "player": "Bot · Control",
+      "message": "Trigger detected: Honey Lemon - Testing the Limits · ADVANCED CHEMISTRY — When questing (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:58.869Z",
+      "turn": 20,
+      "round": 6,
+      "player": "Bot · Control",
+      "message": "Bot · Control has no Item to banish for Honey Lemon - Testing the Limits; the optional effect does nothing."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:58.869Z",
+      "turn": 20,
+      "round": 6,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolved Honey Lemon - Testing the Limits's trigger using banishOwnItemThenDrawAndInkDrop."
+    },
+    {
+      "timestamp": "2026-12-11T05:49:59.336Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "Your turn begins: Ready step complete; 3 permanent inkwell ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:50:02.876Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "You put Emily Quackfaster - Level-Headed Librarian into your inkwell. Permanent ink: 4/4. Ink drops: 0."
+    },
+    {
+      "timestamp": "2026-12-11T05:50:08.324Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "You played Scrooge McDuck - Ghostly Ebenezer ready for 1 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:50:13.494Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "You played Gaston - Frightful Bully ready for 1 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:50:20.922Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "You played Galactic Communicator ready for 2 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:50:30.186Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Scrooge McDuck - Ghostly Ebenezer using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:50:30.279Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "Trigger detected: Donald Duck - Fred Honeywell · SPIRIT OF GIVING — When a card is put under a character or location (You)."
+    },
+    {
+      "timestamp": "2026-12-11T05:50:30.279Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "You activates Scrooge McDuck - Ghostly Ebenezer: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:50:32.312Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Scrooge McDuck - Ghostly Ebenezer with Spirit of Giving."
+    },
+    {
+      "timestamp": "2026-12-11T05:50:32.312Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "You finished resolving Donald Duck - Fred Honeywell's triggered ability."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:09.185Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "PLAYER-REPORTED ISSUE · the scrooge mcduck is counting cards previously under him even after he was removed from play it should have reset the count"
+    },
+    {
+      "timestamp": "2026-12-11T05:51:40.058Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "Goofy - Ghost of Jacob Marley challenges Baloo - von Bruinwald XIII."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:40.558Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "Trigger detected: Baloo - von Bruinwald XIII · LET'S MAKE LIKE A TREE — When banished (Bot · Builder)."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:40.648Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "Baloo - von Bruinwald XIII is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:42.785Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "Bot · Builder resolves action: gain 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:42.785Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "Bot · Builder resolved Baloo - von Bruinwald XIII's trigger using lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:48.867Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "Donald Duck - Fred Honeywell challenges Piglet - Pooh Pirate Captain."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:49.410Z",
+      "turn": 21,
+      "round": 6,
+      "player": "You",
+      "message": "Piglet - Pooh Pirate Captain is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:55.329Z",
+      "turn": 22,
+      "round": 6,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:56.222Z",
+      "turn": 22,
+      "round": 6,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Toulouse - Rough and Tumble for free using Stitch Coconut."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:56.297Z",
+      "turn": 22,
+      "round": 6,
+      "player": "Bot · Builder",
+      "message": "Trigger detected: Toulouse - Rough and Tumble · UNBECOMING BEHAVIOR — When played (Bot · Builder)."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:56.297Z",
+      "turn": 22,
+      "round": 6,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder uses Stitch — Rock Star to play Toulouse - Rough and Tumble from their hand for free."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:58.249Z",
+      "turn": 22,
+      "round": 6,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder prevents opponents from playing Actions until the start of their next turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:51:58.249Z",
+      "turn": 22,
+      "round": 6,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder resolved Toulouse - Rough and Tumble's trigger using vine-toulouse."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:00.034Z",
+      "turn": 22,
+      "round": 6,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder gets a 1-ink discount on the next character they play this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:00.034Z",
+      "turn": 22,
+      "round": 6,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder activates Lantern: You pay 1 ⬡ less for the next character you play this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:00.952Z",
+      "turn": 22,
+      "round": 6,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Rafiki - Shaman of the Savanna for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:01.546Z",
+      "turn": 22,
+      "round": 6,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Maleficent - Exultant Spellcaster for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:02.133Z",
+      "turn": 23,
+      "round": 6,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:03.128Z",
+      "turn": 23,
+      "round": 6,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro inks Captain Hook - Underhanded."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:04.421Z",
+      "turn": 23,
+      "round": 6,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Goofy - Ghost of Jacob Marley."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:07.813Z",
+      "turn": 23,
+      "round": 6,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts the top card of their deck facedown under Little John - Impermanent Outlaw using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:07.900Z",
+      "turn": 23,
+      "round": 6,
+      "player": "Bot · Aggro",
+      "message": "Trigger detected: Little John - Impermanent Outlaw · READY TO RASSLE — When a card is put under a character or location (Bot · Aggro)."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:07.900Z",
+      "turn": 23,
+      "round": 6,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro activates Little John - Impermanent Outlaw: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:09.737Z",
+      "turn": 23,
+      "round": 6,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro resolved Little John - Impermanent Outlaw's trigger using donaldReadySource."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:11.615Z",
+      "turn": 23,
+      "round": 6,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts the top card of their deck facedown under Goofy - Ghost of Jacob Marley using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:11.703Z",
+      "turn": 23,
+      "round": 6,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro activates Goofy - Ghost of Jacob Marley: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:12.602Z",
+      "turn": 23,
+      "round": 6,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro quests with Little John - Impermanent Outlaw for 3 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:13.419Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:18.468Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control inks Buzz Lightyear - On the Way."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:27.676Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays Lady Tremaine - Scornful Snob."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:33.009Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays Snow White - Merry as the Morning."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:36.322Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with David Xanatos - Charismatic Leader for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:36.526Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Trigger detected: David Xanatos - Charismatic Leader · WHAT ARE YOU WAITING FOR? — When questing (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:38.832Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control gives Donald Duck - Fred Honeywell Rush this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:38.832Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolved David Xanatos - Charismatic Leader's trigger using keywordGrant."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:39.612Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Mr. Snoops - Betrayed Partner for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:40.574Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Honey Lemon - Testing the Limits for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:40.780Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Trigger detected: Honey Lemon - Testing the Limits · ADVANCED CHEMISTRY — When questing (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:42.711Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control has no Item to banish for Honey Lemon - Testing the Limits; the optional effect does nothing."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:42.712Z",
+      "turn": 24,
+      "round": 7,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolved Honey Lemon - Testing the Limits's trigger using banishOwnItemThenDrawAndInkDrop."
+    },
+    {
+      "timestamp": "2026-12-11T05:52:43.747Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "Your turn begins: Ready step complete; 4 permanent inkwell ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:00.881Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You played Pete - Born to Cheat ready for 2 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:06.995Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Gaston - Frightful Bully using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:07.162Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "Trigger detected: Donald Duck - Fred Honeywell · SPIRIT OF GIVING — When a card is put under a character or location (You)."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:07.162Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You activates Gaston - Frightful Bully: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:09.195Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Gaston - Frightful Bully with Spirit of Giving."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:09.195Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You finished resolving Donald Duck - Fred Honeywell's triggered ability."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:15.484Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Goofy - Ghost of Jacob Marley using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:15.642Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "Trigger detected: Donald Duck - Fred Honeywell · SPIRIT OF GIVING — When a card is put under a character or location (You)."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:15.643Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You activates Goofy - Ghost of Jacob Marley: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:17.578Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Goofy - Ghost of Jacob Marley with Spirit of Giving."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:17.578Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You finished resolving Donald Duck - Fred Honeywell's triggered ability."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:51.986Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "Scrooge McDuck - Ghostly Ebenezer challenges Maleficent - Exultant Spellcaster."
+    },
+    {
+      "timestamp": "2026-12-11T05:53:53.139Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "Maleficent - Exultant Spellcaster is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:01.817Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You quests with Goofy - Ghost of Jacob Marley for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:14.905Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "Donald Duck - Fred Honeywell challenges Rafiki - Shaman of the Savanna."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:15.980Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "Rafiki - Shaman of the Savanna is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:16.197Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "Donald Duck - Fred Honeywell is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:23.046Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You quests with Gaston - Frightful Bully for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:23.208Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "Trigger detected: Gaston - Frightful Bully · TOP THAT! — When questing (You)."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:34.238Z",
+      "turn": 25,
+      "round": 7,
+      "player": "You",
+      "message": "You finished resolving Gaston - Frightful Bully's triggered ability."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:38.130Z",
+      "turn": 26,
+      "round": 7,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:39.145Z",
+      "turn": 26,
+      "round": 7,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder plays Pluto - Friendly Pooch for free using Stitch Coconut."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:39.262Z",
+      "turn": 26,
+      "round": 7,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder uses Stitch — Rock Star to play Pluto - Friendly Pooch from their hand for free."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:42.532Z",
+      "turn": 26,
+      "round": 7,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder gets a 1-ink discount on the next character they play this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:42.533Z",
+      "turn": 26,
+      "round": 7,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder activates Lantern: You pay 1 ⬡ less for the next character you play this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:45.337Z",
+      "turn": 26,
+      "round": 7,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder quests with Toulouse - Rough and Tumble for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:46.232Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:48.822Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Clarabelle - Clumsy Guest."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:48.960Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Trigger detected: Clarabelle - Clumsy Guest · BUTTERFINGERS — When played (Bot · Aggro)."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:52.286Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro pays 2 ink and banishes Lantern."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:52.286Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro resolved Clarabelle - Clumsy Guest's trigger using vine-clarabelle."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:54.334Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts the top card of their deck facedown under Little John - Impermanent Outlaw using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:54.462Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Trigger detected: Little John - Impermanent Outlaw · READY TO RASSLE — When a card is put under a character or location (Bot · Aggro)."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:54.462Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro activates Little John - Impermanent Outlaw: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:56.015Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro resolved Little John - Impermanent Outlaw's trigger using donaldReadySource."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:57.948Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts the top card of their deck facedown under Goofy - Ghost of Jacob Marley using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:58.076Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro activates Goofy - Ghost of Jacob Marley: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:59.068Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro quests with Goofy - Ghost of Jacob Marley for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:54:59.894Z",
+      "turn": 27,
+      "round": 7,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro quests with Little John - Impermanent Outlaw for 3 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:01.081Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:04.812Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control inks Goofy - Dancing Superstar."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:06.447Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays Captain Hook - Underhanded."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:10.307Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with David Xanatos - Charismatic Leader for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:10.548Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Trigger detected: David Xanatos - Charismatic Leader · WHAT ARE YOU WAITING FOR? — When questing (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:12.821Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control gives Goofy - Ghost of Jacob Marley Rush this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:12.822Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolved David Xanatos - Charismatic Leader's trigger using keywordGrant."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:13.693Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Lady Tremaine - Scornful Snob for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:14.627Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Snow White - Merry as the Morning for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:14.870Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Trigger detected: Snow White - Merry as the Morning · CLARION CALL — When questing (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:16.978Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Snow White - Merry as the Morning has no legal target for return; the instruction resolves without changing the game state."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:16.978Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolved Snow White - Merry as the Morning's trigger using return, conditional-prior-effect-succeeded."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:17.847Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Mr. Snoops - Betrayed Partner for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:18.784Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Honey Lemon - Testing the Limits for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:19.029Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Trigger detected: Honey Lemon - Testing the Limits · ADVANCED CHEMISTRY — When questing (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:22.443Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control has no Item to banish for Honey Lemon - Testing the Limits; the optional effect does nothing."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:22.443Z",
+      "turn": 28,
+      "round": 8,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolved Honey Lemon - Testing the Limits's trigger using banishOwnItemThenDrawAndInkDrop."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:23.777Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "Your turn begins: Ready step complete; 4 permanent inkwell ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:33.256Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You put Clarabelle - Clumsy Guest into your inkwell. Permanent ink: 5/5. Ink drops: 0."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:38.605Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You quests with Goofy - Ghost of Jacob Marley for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:44.071Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Scrooge McDuck - Ghostly Ebenezer using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:55:44.221Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You activates Scrooge McDuck - Ghostly Ebenezer: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:56:04.281Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "Scrooge McDuck - Ghostly Ebenezer challenges Little John - Impermanent Outlaw."
+    },
+    {
+      "timestamp": "2026-12-11T05:56:05.382Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "Little John - Impermanent Outlaw is banished with 2 card(s) beneath it."
+    },
+    {
+      "timestamp": "2026-12-11T05:56:18.069Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Gaston - Frightful Bully using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:56:18.206Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You activates Gaston - Frightful Bully: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:56:33.679Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You resolves action: return Toulouse - Rough and Tumble to Bot · Builder's hand."
+    },
+    {
+      "timestamp": "2026-12-11T05:56:33.679Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You activates Galactic Communicator: Return chosen character with 2 ¤ or less to their player's hand."
+    },
+    {
+      "timestamp": "2026-12-11T05:56:42.487Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You quests with Pete - Born to Cheat for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:56:42.663Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "Trigger detected: Pete - Born to Cheat · I CLOBBER YOU! — When questing (You)."
+    },
+    {
+      "timestamp": "2026-12-11T05:56:53.972Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You resolves action: return Lady Tremaine - Scornful Snob to Bot · Control's hand."
+    },
+    {
+      "timestamp": "2026-12-11T05:56:53.972Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You finished resolving Pete - Born to Cheat's triggered ability."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:13.797Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You quests with Gaston - Frightful Bully for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:13.930Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "Trigger detected: Gaston - Frightful Bully · TOP THAT! — When questing (You)."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:24.071Z",
+      "turn": 29,
+      "round": 8,
+      "player": "You",
+      "message": "You finished resolving Gaston - Frightful Bully's triggered ability."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:30.060Z",
+      "turn": 30,
+      "round": 8,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:31.076Z",
+      "turn": 30,
+      "round": 8,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder inks Toulouse - Rough and Tumble."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:34.145Z",
+      "turn": 30,
+      "round": 8,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder gets a 1-ink discount on the next character they play this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:34.146Z",
+      "turn": 30,
+      "round": 8,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder activates Pluto - Friendly Pooch: You pay 1 ⬡ less for the next character you play this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:34.965Z",
+      "turn": 31,
+      "round": 8,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:37.026Z",
+      "turn": 31,
+      "round": 8,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Lady Tremaine - Sinister Socialite."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:40.646Z",
+      "turn": 31,
+      "round": 8,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts the top card of their deck facedown under Goofy - Ghost of Jacob Marley using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:40.746Z",
+      "turn": 31,
+      "round": 8,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro activates Goofy - Ghost of Jacob Marley: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:42.562Z",
+      "turn": 31,
+      "round": 8,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts the top card of their deck facedown under Lady Tremaine - Sinister Socialite using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:42.657Z",
+      "turn": 31,
+      "round": 8,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro activates Lady Tremaine - Sinister Socialite: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:43.806Z",
+      "turn": 31,
+      "round": 8,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro quests with Goofy - Ghost of Jacob Marley for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:44.576Z",
+      "turn": 31,
+      "round": 8,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro quests with Clarabelle - Clumsy Guest for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:45.776Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:46.858Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control inks Minnie Mouse - Amethyst Champion."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:48.207Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays Lady Tremaine - Scornful Snob."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:51.345Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Mr. Snoops - Betrayed Partner for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:52.197Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with David Xanatos - Charismatic Leader for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:52.401Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Trigger detected: David Xanatos - Charismatic Leader · WHAT ARE YOU WAITING FOR? — When questing (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:54.786Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control gives Goofy - Ghost of Jacob Marley Rush this turn."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:54.786Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolved David Xanatos - Charismatic Leader's trigger using keywordGrant."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:55.587Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Captain Hook - Underhanded for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:56.457Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Snow White - Merry as the Morning for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:56.662Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Trigger detected: Snow White - Merry as the Morning · CLARION CALL — When questing (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:59.645Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Snow White - Merry as the Morning has no legal target for return; the instruction resolves without changing the game state."
+    },
+    {
+      "timestamp": "2026-12-11T05:57:59.645Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolved Snow White - Merry as the Morning's trigger using return, conditional-prior-effect-succeeded."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:00.460Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Honey Lemon - Testing the Limits for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:00.665Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Trigger detected: Honey Lemon - Testing the Limits · ADVANCED CHEMISTRY — When questing (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:03.247Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control has no Item to banish for Honey Lemon - Testing the Limits; the optional effect does nothing."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:03.247Z",
+      "turn": 32,
+      "round": 9,
+      "player": "Bot · Control",
+      "message": "Bot · Control resolved Honey Lemon - Testing the Limits's trigger using banishOwnItemThenDrawAndInkDrop."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:04.497Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Your turn begins: Ready step complete; 5 permanent inkwell ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:10.604Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "You put Hercules - Spectral Demigod into your inkwell. Permanent ink: 6/6. Ink drops: 0."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:12.490Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "You played Wreck-It Ralph - Raging Wrecker ready for 6 ink."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:15.152Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Wreck-It Ralph - Raging Wrecker using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:15.308Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "You activates Wreck-It Ralph - Raging Wrecker: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:26.686Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "You puts the top card of their deck facedown under Scrooge McDuck - Ghostly Ebenezer using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:26.842Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "You activates Scrooge McDuck - Ghostly Ebenezer: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:31.358Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Scrooge McDuck - Ghostly Ebenezer challenges David Xanatos - Charismatic Leader."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:32.361Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Trigger detected: David Xanatos - Charismatic Leader · LEARN FROM EVERYTHING — When banished (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:32.516Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "David Xanatos - Charismatic Leader is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:32.762Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Scrooge McDuck - Ghostly Ebenezer is banished with 7 card(s) beneath it."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:35.620Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Bot · Control resolves action: draw 1 card."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:35.620Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Bot · Control resolved David Xanatos - Charismatic Leader's trigger using draw."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:46.242Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Gaston - Frightful Bully challenges Captain Hook - Underhanded."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:46.434Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Trigger detected: Captain Hook - Underhanded · UPPER HAND — When challenged (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:48.788Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Bot · Control resolves action: draw 1 card."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:48.788Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Bot · Control resolved Captain Hook - Underhanded's trigger using draw."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:58.527Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Goofy - Ghost of Jacob Marley challenges Honey Lemon - Testing the Limits."
+    },
+    {
+      "timestamp": "2026-12-11T05:58:59.241Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Honey Lemon - Testing the Limits is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:59:49.137Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Pete - Born to Cheat challenges Captain Hook - Underhanded."
+    },
+    {
+      "timestamp": "2026-12-11T05:59:49.288Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Trigger detected: Captain Hook - Underhanded · UPPER HAND — When challenged (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T05:59:49.710Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Captain Hook - Underhanded is banished."
+    },
+    {
+      "timestamp": "2026-12-11T05:59:52.904Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Bot · Control resolves action: draw 1 card."
+    },
+    {
+      "timestamp": "2026-12-11T05:59:52.904Z",
+      "turn": 33,
+      "round": 9,
+      "player": "You",
+      "message": "Bot · Control resolved Captain Hook - Underhanded's trigger using draw."
+    },
+    {
+      "timestamp": "2026-12-11T05:59:58.241Z",
+      "turn": 34,
+      "round": 9,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T05:59:59.178Z",
+      "turn": 34,
+      "round": 9,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder inks Stitch - Rock Star."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:01.164Z",
+      "turn": 34,
+      "round": 9,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder gets a 1-ink discount on the next character they play this turn."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:01.165Z",
+      "turn": 34,
+      "round": 9,
+      "player": "Bot · Builder",
+      "message": "Bot · Builder activates Pluto - Friendly Pooch: You pay 1 ⬡ less for the next character you play this turn."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:01.932Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:03.607Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro plays Megara - Secret Keeper."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:07.297Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts the top card of their deck facedown under Goofy - Ghost of Jacob Marley using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:07.395Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro activates Goofy - Ghost of Jacob Marley: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:09.536Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts the top card of their deck facedown under Lady Tremaine - Sinister Socialite using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:09.630Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro activates Lady Tremaine - Sinister Socialite: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:12.623Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro puts the top card of their deck facedown under Megara - Secret Keeper using Boost."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:12.723Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro activates Megara - Secret Keeper: Put the top card of your deck facedown under this character."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:14.032Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro challenges Snow White - Merry as the Morning."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:14.628Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Trigger detected: Snow White - Merry as the Morning · NEVER FORGOTTEN — When banished (Bot · Control)."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:14.721Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Snow White - Merry as the Morning is banished."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:17.819Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Control returns Snow White - Merry as the Morning from discard to hand."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:17.820Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Control resolved Snow White - Merry as the Morning's trigger using sourceReturn."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:18.489Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro quests with Goofy - Ghost of Jacob Marley for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:19.250Z",
+      "turn": 35,
+      "round": 9,
+      "player": "Bot · Aggro",
+      "message": "Bot · Aggro quests with Clarabelle - Clumsy Guest for 1 lore."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:19.951Z",
+      "turn": 36,
+      "round": 10,
+      "player": "Bot · Control",
+      "message": "Bot · Control's turn begins: Ready step complete; their permanent ink refreshes."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:33.944Z",
+      "turn": 36,
+      "round": 10,
+      "player": "Bot · Control",
+      "message": "Bot · Control inks Strange Things."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:49.402Z",
+      "turn": 36,
+      "round": 10,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays Chernabog's Followers - Creatures of Evil."
+    },
+    {
+      "timestamp": "2026-12-11T06:00:58.687Z",
+      "turn": 36,
+      "round": 10,
+      "player": "Bot · Control",
+      "message": "Bot · Control plays Sleepy - Deep Sleeper."
+    },
+    {
+      "timestamp": "2026-12-11T06:01:01.767Z",
+      "turn": 36,
+      "round": 10,
+      "player": "Bot · Control",
+      "message": "Bot · Control quests with Lady Tremaine - Scornful Snob for 2 lore."
+    },
+    {
+      "timestamp": "2026-12-11T06:01:01.770Z",
+      "turn": 36,
+      "round": 10,
+      "player": "Bot · Control",
+      "message": "🏆 Bot · Control wins the Coconut game with 25 lore!"
+    }
+  ]
+}

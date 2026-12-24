@@ -1,0 +1,23 @@
+{
+  "checkedAt": "2026-12-24T04:37:57.019Z",
+  "buildTitle": "Coconut Arena 1.9.373 — Lorcana Table",
+  "buildBytes": 11808059,
+  "buildSha256": "6d5d1ec8bb49dea8c7712d0192721aac8ec2a8eb87429ea26bbdba738de8a3b7",
+  "ledgerRows": 94,
+  "ledgerStatusCounts": {
+    "PASS": 0,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT_RUN": 94
+  },
+  "structuralValidation": "PASS (inherited from validated structural report)",
+  "runtimeCertification": {
+    "tested": 0,
+    "passed": 0,
+    "failed": 0,
+    "blocked": 0,
+    "notRun": 94,
+    "fourPlayerMatch": "NOT_RUN"
+  },
+  "note": "Workspace integrity check only; it does not execute gameplay or certify abilities."
+}
